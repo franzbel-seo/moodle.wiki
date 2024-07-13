@@ -49,6 +49,6 @@ def funcion_ejemplo():
 |sasdsd|
 |----|
 |sas|
-|
-```Esta es una línea muy larga que se ajustará automática```
-|
+|```
+Esta es una línea muy larga que se ajustará automática
+```|
