@@ -22,24 +22,6 @@ Formación en diversas ramas de la ingeniería, con énfasis en la aplicación p
 ```
 Programa enfocado en el diseño, construcción y mantenimiento de infraestructuras. Forma profesionales capaces de planificar y ejecutar proyectos de obras civiles como edificios, carreteras, puentes, sistemas de agua y saneamiento. Los estudiantes adquieren habilidades en cálculo estructural, mecánica de suelos, hidráulica, y gestión de proyectos, preparándose para liderar el desarrollo de infraestructuras sostenibles y resilientes.
 ```
-#### INGENIERÍA ELÉCTRICA
-```
-Carrera centrada en el estudio y aplicación de la electricidad, electrónica y electromagnetismo. Prepara a los estudiantes para diseñar, desarrollar y mantener sistemas eléctricos y electrónicos, desde la generación y distribución de energía hasta el diseño de circuitos integrados. Se enfoca en energías renovables, sistemas de potencia, automatización y control, formando profesionales para la innovación tecnológica y la transición energética.
-```
-#### INGENIERÍA DE SISTEMAS
-```
-Programa que combina informática y gestión de tecnologías. Forma profesionales capaces de diseñar, implementar y mantener sistemas de información y software. Los estudiantes desarrollan habilidades en programación, bases de datos, redes, inteligencia artificial y ciberseguridad, preparándose para liderar la transformación digital en diversos sectores.
-```
-
-### FACULTAD DE HUMANIDADES
-```
-Programas centrados en el estudio del ser humano, su cultura, historia y expresiones artísticas.
-```
-
-#### FILOSOFÍA
-```
-Programa que explora el pensamiento crítico, la lógica y las grandes preguntas sobre la existencia, el conocimiento y la ética. Los estudiantes analizan la historia de las ideas, desde los filósofos clásicos hasta los contemporáneos, desarrollando habilidades en argumentación, análisis conceptual y reflexión ética. La carrera prepara a los graduados para roles en educación, investigación, ética aplicada, consultoría y diversos campos que requieren pensamiento analítico y creatividad intelectual.
-```
 ### FACULTAD DE CIENCIAS SOCIALES
 ```
 Carreras orientadas al análisis y comprensión de la sociedad y el comportamiento humano.
@@ -57,7 +39,16 @@ Programas de especialización y profundización para profesionales graduados.
 ```
 Estudios avanzados que combinan investigación y aplicación práctica en campos específicos.
 ```
-### DOCTORADOS
+#### Maestría en Educación
 ```
-Programas de alto nivel académico enfocados en la investigación original y la contribución al conocimiento.
+Programa avanzado que profundiza en teorías pedagógicas, metodologías de enseñanza y gestión educativa. Los estudiantes exploran temas como diseño curricular, tecnología educativa, evaluación del aprendizaje e investigación en educación. Desarrolla habilidades para liderar innovaciones pedagógicas, implementar políticas educativas y mejorar procesos de enseñanza-aprendizaje. Prepara a los graduados para roles de liderazgo en instituciones educativas, desarrollo de políticas educativas, consultoría pedagógica e investigación educativa.
+```
+#### Maestría en Administración de Empresas
+```
+Programa avanzado que desarrolla líderes empresariales con una visión integral de los negocios. Cubre áreas como estrategia, finanzas, marketing, operaciones y recursos humanos. Prepara a los profesionales para tomar decisiones estratégicas, liderar equipos y gestionar organizaciones en un entorno global y dinámico.
+```
+#### Maestría en Ingeniería Ambiental
+```
+Programa especializado que se enfoca en soluciones técnicas y de gestión para problemas ambientales. Abarca áreas como tratamiento de aguas y residuos, control de la contaminación atmosférica, gestión de recursos naturales y evaluación de impacto ambiental. Los estudiantes desarrollan habilidades en modelación ambiental, diseño de sistemas sostenibles y análisis de ciclo de vida. Prepara profesionales para liderar proyectos de sostenibilidad, consultoría ambiental, gestión de recursos en industrias y desarrollo de políticas ambientales.
+
 ```
