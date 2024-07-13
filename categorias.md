@@ -1,9 +1,11 @@
 ```mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+    PREGRADO-->id1[FACULTAD DE INGENIERÍA];
+    id1 --> id4[Ingeniería Civil];
+    id1 --> id5[Ingeniería Eléctrica];
+    id1 --> id6[Ingeniería de Sistemas];
+    PREGRADO-->id2[FACULTAD DE HUMANIDADES];
+    PREGRADO-->id3[FACULTAD DE CIENCIAS SOCIALES];
 ```
 ## PREGRADO
 ```
