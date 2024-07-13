@@ -11,8 +11,8 @@ graph TD;
     
 ```
 ## PREGRADO
-||
-----
+| |
+|----|
 |Programas académicos de formación profesional de primer nivel. Programas académicos de formación profesional de primer nivel.|
 
 
