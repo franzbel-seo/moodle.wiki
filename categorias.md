@@ -46,3 +46,7 @@ Otra línea igualmente larga que seguirá el mismo comportamiento, mostrando có
 def funcion_ejemplo():
     print("Esta es una línea muy larga que no se ajustará automáticamente y se desplazará horizontalmente en GitHub Markdown.")
 ```
+|sasdsd|
+|----|
+|sas|
+|fdfdffd|
