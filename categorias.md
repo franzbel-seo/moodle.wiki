@@ -1,18 +1,14 @@
 ### CATEGORÍAS Y CURSOS
 ```mermaid
 graph TD;
-    POSTGRADO-->id1[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
-    POSTGRADO-->id20[DIPLOMADO EN EDUCACIÓN SUPERIOR];
+    PREGRADO-->id1[INGENIERÍA DE SISTEMAS];
+    PREGRADO --> id2[COMUNICACIÓN SOCIAL];
+    id2 --> id100[Historia del Periodismo];
+    id2 --> id200[Producción Audiovisual];
 
+    POSTGRADO-->id3[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
+    POSTGRADO-->id4[DIPLOMADO EN EDUCACIÓN SUPERIOR];
     
-
-    
-
-    PREGRADO-->id2[INGENIERÍA DE SISTEMAS];
-    
-    PREGRADO --> id3[COMUNICACIÓN SOCIAL];
-    id3 --> id100[Historia del Periodismo];
-    id3 --> id200[Producción Audiovisual];
 ```
 ## PREGRADO
 ```
