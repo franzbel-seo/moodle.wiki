@@ -49,4 +49,4 @@ def funcion_ejemplo():
 |sasdsd|
 |----|
 |sas|
-|``jejejes``|
+|``Esta es una línea muy larga que se ajustará automática``|
