@@ -1,11 +1,12 @@
 ```mermaid
 graph TD;
-    PREGRADO-->id1[FACULTAD DE INGENIERÍA];
-    id1 --> id4[Ingeniería Civil];
-    id1 --> id5[Ingeniería Eléctrica];
-    id1 --> id6[Ingeniería de Sistemas];
-    PREGRADO-->id2[FACULTAD DE HUMANIDADES];
-    id2 --> Filosofía
+    POSTGRADO-->id1[MAESTRIAS];
+    id1 --> id4[Maestría en Educación];
+    id1 --> id5[Maestría en Administración de Empresas];
+    id1 --> id6[Maestría en Ingeniería Ambiental];
+
+    PREGRADO-->id2[FACULTAD DE INGENIERÍA];
+    id2 --> id7[Ingeniería Civil];
     PREGRADO --> id3[FACULTAD DE CIENCIAS SOCIALES];
     id3 --> Psicología
 ```
