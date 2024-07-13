@@ -15,9 +15,9 @@ graph TD;
 Programas académicos de formación profesional de primer nivel.
 ```
 ### INGENIERÍA DE SISTEMAS
-`` 
+``` 
 Programa que combina informática y gestión de tecnologías. Forma profesionales capaces de diseñar, implementar y mantener sistemas de información y software. Los estudiantes desarrollan habilidades en programación, bases de datos, redes, inteligencia artificial y ciberseguridad, preparándose para liderar la transformación digital en diversos sectores.
-``
+```
 ### COMUNICACIÓN SOCIAL
 ```
 Programa que forma profesionales versátiles en el campo de la comunicación masiva y estratégica. Los estudiantes exploran áreas como periodismo, producción audiovisual, comunicación organizacional, publicidad y relaciones públicas. Desarrollan habilidades en redacción, investigación, manejo de medios digitales, análisis crítico de la información y creación de contenidos multiplataforma. La carrera prepara a los graduados para roles en medios de comunicación, agencias de publicidad, departamentos de comunicación corporativa, organizaciones no gubernamentales y emprendimientos en el sector de la comunicación digital. Enfatiza la comprensión de los procesos comunicativos en la era digital, la ética en la comunicación y la capacidad de adaptar mensajes a diversos públicos y plataformas.
@@ -37,3 +37,17 @@ Programa especializado diseñado para fortalecer las competencias pedagógicas d
 ```
 
 
+<style>
+pre {
+    white-space: pre-wrap;       /* CSS3 */
+    white-space: -moz-pre-wrap;  /* Firefox */
+    white-space: -pre-wrap;      /* Opera <7 */
+    white-space: -o-pre-wrap;    /* Opera 7 */
+    word-wrap: break-word;       /* IE */
+}
+</style>
+
+```
+Esta es una línea muy larga que se ajustará automáticamente al ancho de la pantalla si el CSS adecuado está en uso.
+Otra línea igualmente larga que seguirá el mismo comportamiento, mostrando cómo se puede ajustar el contenido extensamente para que sea visible sin desplazamiento horizontal.
+```
