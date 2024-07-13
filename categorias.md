@@ -51,3 +51,8 @@ pre {
 Esta es una línea muy larga que se ajustará automáticamente al ancho de la pantalla si el CSS adecuado está en uso.
 Otra línea igualmente larga que seguirá el mismo comportamiento, mostrando cómo se puede ajustar el contenido extensamente para que sea visible sin desplazamiento horizontal.
 ```
+```python
+# Este es un ejemplo de código con una línea muy larga que se desplazará horizontalmente en GitHub Markdown para evitar que el contenido se desborde fuera de la vista.
+def funcion_ejemplo():
+    print("Esta es una línea muy larga que no se ajustará automáticamente y se desplazará horizontalmente en GitHub Markdown.")
+```
