@@ -13,6 +13,8 @@ graph TD;
 ## PREGRADO
 ```javascript copy
 const copyMe = true
+Programas académicos de formación profesional de primer nivel.
+Programas académicos de formación profesional de primer nivel.Programas académicos de formación profesional de primer nivel.
 ```
 ```
 Programas académicos de formación profesional de primer nivel.
