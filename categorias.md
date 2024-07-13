@@ -10,8 +10,8 @@ graph TD;
     POSTGRADO-->id4[DIPLOMADO EN EDUCACIÓN SUPERIOR];
     
 ```
-## PREGRADO
-| |
+
+|PREGRADO |
 |----|
 |Programas académicos de formación profesional de primer nivel. Programas académicos de formación profesional de primer nivel.|
 
