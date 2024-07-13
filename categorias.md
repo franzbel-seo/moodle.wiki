@@ -53,4 +53,4 @@ def funcion_ejemplo():
 
 | Name | Signature Code                 |
 |------|--------------------------------|
-| Minhas Kamal | <pre>main(m,k){<br>  for(<br>    ;<br>    m%k--?:(k=m++);<br>    k^1?:printf("%i\|",m)<br>  );<br>}</pre> |
+| Minhas Kamal | <pre>main(m,k){<br>  for(<br>    ;<br>    m%k--?:(k=m++);<br>    k^1?:printf("%i\|",m)<br>  );<br>}saassasssasasasasas asasa sasasasasasasa asasa sasasasasasasasa asasas asasasas asasasas asasasasa sasasa</pre> |
