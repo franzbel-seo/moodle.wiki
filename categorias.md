@@ -11,7 +11,9 @@ graph TD;
     
 ```
 ## PREGRADO
->```Programas académicos de formación profesional de primer nivel.Programas académicos de formación profesional de primer nivel.```
+```
+>Programas académicos de formación profesional de primer nivel.Programas >académicos de formación profesional de primer nivel.
+```
 ### INGENIERÍA DE SISTEMAS
 ``` 
 Programa que combina informática y gestión de tecnologías. Forma profesionales capaces de diseñar, implementar y mantener sistemas de información y software. Los estudiantes desarrollan habilidades en programación, bases de datos, redes, inteligencia artificial y ciberseguridad, preparándose para liderar la transformación digital en diversos sectores.
