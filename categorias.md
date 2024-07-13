@@ -49,6 +49,8 @@ def funcion_ejemplo():
 |sasdsd|
 |----|
 |sas|
-|```
-Esta es una línea muy larga que se ajustará automática
-```|
+|```Esta es una línea muy larga que se ajustará automática```|
+
+| Name | Signature Code                 |
+|------|--------------------------------|
+| Minhas Kamal | <pre>main(m,k){<br>  for(<br>    ;<br>    m%k--?:(k=m++);<br>    k^1?:printf("%i\|",m)<br>  );<br>}</pre> |
