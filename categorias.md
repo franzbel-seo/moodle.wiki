@@ -37,19 +37,9 @@ Programa especializado diseñado para fortalecer las competencias pedagógicas d
 ```
 
 
-<style>
-pre {
-    white-space: pre-wrap;       /* CSS3 */
-    white-space: -moz-pre-wrap;  /* Firefox */
-    white-space: -pre-wrap;      /* Opera <7 */
-    white-space: -o-pre-wrap;    /* Opera 7 */
-    word-wrap: break-word;       /* IE */
-}
-</style>
-
 ```
-Esta es una línea muy larga que se ajustará automáticamente al ancho de la pantalla si el CSS adecuado está en uso.
-Otra línea igualmente larga que seguirá el mismo comportamiento, mostrando cómo se puede ajustar el contenido extensamente para que sea visible sin desplazamiento horizontal.
+Esta es una línea muy larga que se ajustará automáticamente al ancho de la\ pantalla si el CSS adecuado está en uso.\
+Otra línea igualmente larga que seguirá el mismo comportamiento, mostrando cómo\ se puede ajustar el contenido extensamente para que sea visible sin desplazamiento horizontal.\
 ```
 ```python
 # Este es un ejemplo de código con una línea muy larga que se desplazará horizontalmente en GitHub Markdown para evitar que el contenido se desborde fuera de la vista.
