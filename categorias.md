@@ -76,3 +76,5 @@ En un sitio Moodle nuevo existe una categoría para los cursos por defecto llama
 A veces puede resultar útil tener una subcategoría. Por ejemplo, es posible que tenga una categoría "PREGRADO" y desee tener subcategorías "Ingeniería de sistemas ", y "Comunicación social".
 
 > Administración del sitio > Cursos >  Administrar cursos y categorías 
+![crear-subcategoria](https://github.com/user-attachments/assets/3a2aca8f-8a07-4dcc-b602-adfc2172e8b7)
+
