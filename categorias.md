@@ -1,4 +1,10 @@
-### CATEGORÍAS Y CURSOS
+## CATEGORÍAS DE CURSOS
+### Hechos fundamentales
+1. Las categorías nos permiten organizar los cursos de la institución. 
+
+2. En un sitio Moodle nuevo existe una categoría para los cursos por defecto llamada "Categoría 1" (que puede renombrarse). Un Creador de curso, Administrador o Mánager puede colocar todos los cursos en la categoría “Categoría 1”. Sin embargo, a los profesores y estudiantes les resultará más fácil encontrar sus cursos si están organizados por nombres de categorías descriptivos.
+
+### EJEMPLO DE CATEGORIAS 
 ```mermaid
 graph TD;
     PREGRADO-->id1[INGENIERÍA DE SISTEMAS];
@@ -10,14 +16,30 @@ graph TD;
     POSTGRADO-->id4[DIPLOMADO EN EDUCACIÓN SUPERIOR];
     
 ```
+## DESCRIPCIONES DE LAS CATEGORÍAS 
+Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
+### PROMPT:
+```
+Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es generar una descripción corta para las categorías de una institución. La jerarquía de categorías es la siguiente:
+
+1  SUPERIOR
+1.1 PREGRADO
+1.1.1 INGENIERÍA DE SISTEMAS
+1.1.2 COMUNICACIÓN SOCIAL
+1.2 POSTGRADO
+1.2.1 DIPLOMADO EN COMPETENCIAS TIC Y TAC
+1.2.2 DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR
+```
+
+## CREAR UNA CATEGORÍA
+Nos dirigimos a:
+Administración del sitio > Cursos >  Administrar cursos y categorías > Crear nueva categoría
+
+
+
 ## PREGRADO
-```javascript copy
-const copyMe = true
-Programas académicos de formación profesional de primer nivel.
-Programas académicos de formación profesional de primer nivel.Programas académicos de formación profesional de primer nivel.
 ```
-```
-Programas académicos de formación profesional de primer nivel.
+Programas de formación universitaria diseñados para proporcionar a los estudiantes una base sólida en diversas disciplinas, preparándolos para el mercado laboral y estudios avanzados.
 ```
 ### INGENIERÍA DE SISTEMAS
 ``` 
@@ -31,12 +53,12 @@ Programa que forma profesionales versátiles en el campo de la comunicación mas
 ```
 Programas de especialización y profundización para profesionales graduados.
 ```
-#### DIPLOMADO EN COMPETENCIAS TIC Y TAC
+### DIPLOMADO EN COMPETENCIAS TIC Y TAC
 ```
 Programa especializado que integra las Tecnologías de la Información y Comunicación (TIC) con las Tecnologías del Aprendizaje y el Conocimiento (TAC) en el ámbito educativo. Los participantes exploran herramientas digitales avanzadas, plataformas de aprendizaje en línea, diseño de contenidos educativos digitales y estrategias pedagógicas innovadoras. El diplomado desarrolla habilidades en la creación de entornos de aprendizaje virtual, uso de recursos educativos abiertos, evaluación digital y gestión de aulas virtuales. Prepara a los educadores para implementar metodologías activas como el aula invertida, aprendizaje basado en proyectos y gamificación utilizando tecnología. Está diseñado para docentes, formadores, diseñadores instruccionales y profesionales de la educación que buscan potenciar sus competencias digitales y mejorar los procesos de enseñanza-aprendizaje en la era digital.
 
 ```
-#### DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR
+### DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR
 ```
 Programa especializado diseñado para fortalecer las competencias pedagógicas de profesionales que se desempeñan o desean desempeñarse como docentes en el ámbito universitario. Los participantes exploran teorías educativas contemporáneas, estrategias de enseñanza-aprendizaje para adultos, diseño curricular basado en competencias y métodos de evaluación innovadores. El diplomado desarrolla habilidades en planificación educativa, uso de tecnologías educativas, investigación en el aula y tutoría académica. Se abordan temas como la diversidad en el aula universitaria, la ética en la docencia superior y la internacionalización de la educación. Prepara a los educadores para implementar metodologías activas como el aprendizaje basado en problemas, el método de casos y el aprendizaje colaborativo. Está dirigido a profesionales de diversas disciplinas que buscan mejorar su práctica docente en el nivel superior, así como a gestores académicos interesados en innovar en los procesos de enseñanza-aprendizaje universitarios.
 ```
