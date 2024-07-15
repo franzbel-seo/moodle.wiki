@@ -59,3 +59,4 @@ Programa especializado diseñado para fortalecer las competencias pedagógicas d
 ## CREAR UNA CATEGORÍA
 Nos dirigimos a:
 Administración del sitio > Cursos >  Administrar cursos y categorías > Crear nueva categoría
+![crear-categoria-card](https://github.com/user-attachments/assets/f7b45f9e-d339-4683-83fd-b1ce1125b5d8)
