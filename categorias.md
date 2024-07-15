@@ -67,3 +67,5 @@ Administración del sitio > Cursos >  Administrar cursos y categorías > Crear n
 En un sitio Moodle nuevo existe una categoría para los cursos por defecto llamada "Categoría 1" (que puede renombrarse). Un Creador de curso, Administrador o Gestor puede colocar todos los cursos en la categoría “Categoría 1”. Sin embargo, a los profesores y estudiantes les resultará más fácil encontrar sus cursos si están organizados por nombres de categorías descriptivos. A continuación cambiamos el nombre de la categoría por defecto.
 
 > Administración del sitio > Cursos >  Administrar cursos y categorías 
+
+![seleccionar-editar](https://github.com/user-attachments/assets/562420be-273e-4280-a7e0-349d868f580e)
