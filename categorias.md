@@ -69,3 +69,5 @@ En un sitio Moodle nuevo existe una categoría para los cursos por defecto llama
 > Administración del sitio > Cursos >  Administrar cursos y categorías 
 
 ![seleccionar-editar](https://github.com/user-attachments/assets/562420be-273e-4280-a7e0-349d868f580e)
+
+![cambiar-nombre](https://github.com/user-attachments/assets/f7af658c-a94e-4945-8d27-6c436f9d7851)
