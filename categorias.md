@@ -62,5 +62,6 @@ Nos dirigimos a:
 Administración del sitio > Cursos >  Administrar cursos y categorías > Crear nueva categoría
 
 
-![crear-categoria](https://github.com/user-attachments/assets/2a20ec53-c9e6-4e8d-8590-8ff303c4c1ae)
+![como-crear-categoria](https://github.com/user-attachments/assets/18f17219-4e5b-4658-9698-24dd39735042)
+
 
