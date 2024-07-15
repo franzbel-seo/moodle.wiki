@@ -2,8 +2,6 @@
 ### Hechos fundamentales
 1. Las categorías nos permiten organizar los cursos de la institución. 
 
-2. En un sitio Moodle nuevo existe una categoría para los cursos por defecto llamada "Categoría 1" (que puede renombrarse). Un Creador de curso, Administrador o Mánager puede colocar todos los cursos en la categoría “Categoría 1”. Sin embargo, a los profesores y estudiantes les resultará más fácil encontrar sus cursos si están organizados por nombres de categorías descriptivos.
-
 ### EJEMPLO DE CATEGORIAS 
 ```mermaid
 graph TD;
@@ -64,4 +62,8 @@ Administración del sitio > Cursos >  Administrar cursos y categorías > Crear n
 
 ![como-crear-categoria](https://github.com/user-attachments/assets/18f17219-4e5b-4658-9698-24dd39735042)
 
+## CAMBIAR EL NOMBRE DE UNA CATEGORÍA 
 
+En un sitio Moodle nuevo existe una categoría para los cursos por defecto llamada "Categoría 1" (que puede renombrarse). Un Creador de curso, Administrador o Gestor puede colocar todos los cursos en la categoría “Categoría 1”. Sin embargo, a los profesores y estudiantes les resultará más fácil encontrar sus cursos si están organizados por nombres de categorías descriptivos. A continuación cambiamos el nombre de la categoría por defecto.
+
+> Administración del sitio > Cursos >  Administrar cursos y categorías 
