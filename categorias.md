@@ -83,3 +83,7 @@ A veces puede resultar útil tener una subcategoría. Por ejemplo, es posible qu
 
 
 ## MOVER UNA CATEGORÍA
+
+![mover-categoria-1](https://github.com/user-attachments/assets/0874c62c-af67-4a59-93c1-38ea5090e68c)
+
+![mover-categoria-2](https://github.com/user-attachments/assets/ec50209c-c89b-4bcf-897b-6bed9113a06e)
