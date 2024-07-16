@@ -240,3 +240,6 @@
         </tr>
     </tbody>
 </table>
+
+### CREAR EL CURSO
+>Administración del sitio>Cursos>Crear un nuevo curso
