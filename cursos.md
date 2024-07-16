@@ -118,8 +118,7 @@
         </tr>
         <tr>    
             <td colspan="1">Secciones ocultas [Las secciones ocultas se muestran como no disponibles]</td>
-            <td colspan="2"> </td>
-            <td>
+            <td colspan="2"> </td>            
         </tr>
         <tr>    
             <td>Paginación del curso</td>
