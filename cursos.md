@@ -81,6 +81,10 @@
             </td>
         </tr>
         <tr>
+            <td colspan="1">Mis cursos</td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
             <th colspan="3">FORMATO DEL CURSO</th>
         </tr>
         <tr>
