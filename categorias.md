@@ -91,3 +91,7 @@ Puede mover una categoría marcando la casilla a la izquierda de su nombre y lue
 Resultado 
 
 ![mover-categoria-2](https://github.com/user-attachments/assets/ec50209c-c89b-4bcf-897b-6bed9113a06e)
+
+## BORRAR UNA CATEGORÍA
+> Administración del sitio > Cursos >  Administrar cursos y categorías 
+
