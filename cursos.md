@@ -144,7 +144,11 @@
         <tr>    
             <td>Mostrar libro de calificaciones a los estudiantes</td>
             <td>Si</td>
-            <td>Permitir a los estudiantes ver una lista de todas sus calificaciones en el curso.</td>
+            <td>Permitir a los estudiantes tener acceso a sus calificaciones del curso.</td>
+        </tr>
+        <tr>    
+            <td colspan="1">Mostrar libro de calificaciones a los estudiantes</td>
+            <td colspan="2"></td>
         </tr>
         <tr>    
             <td>Mostrar informes de actividad</td>
