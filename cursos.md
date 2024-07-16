@@ -68,7 +68,7 @@
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
         </tr>
         <tr> 
-            <td colspan="3"></td>
+            <td colspan="3"> <img src="https://github.com/user-attachments/assets/fadbba4d-b11b-49f9-97ef-b36fa66a7f06"></td>
         </tr>     
         <tr>    
             <td>Archivos del resumen del curso</td>
