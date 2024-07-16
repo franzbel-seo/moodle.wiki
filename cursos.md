@@ -117,6 +117,11 @@
             <strong>Las secciones ocultas se muestran como no disponibles</strong>: Las secciones ocultas se muestran a los estudiantes como “no disponible” en la página del curso</td>
         </tr>
         <tr>    
+            <td colspan="1">Secciones ocultas [Las secciones ocultas se muestran como no disponibles]</td>
+            <td colspan="2"> </td>
+            <td>
+        </tr>
+        <tr>    
             <td>Paginación del curso</td>
             <td>Mostrar todas las secciones en una página</td>
             <td>Las secciones del curso se pueden mostrar en una página o se distribuyen en varias páginas.</td>
