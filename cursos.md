@@ -118,7 +118,7 @@
         </tr>
         <tr>    
             <td colspan="1">Secciones ocultas [Las secciones ocultas se muestran como no disponibles]</td>
-            <td colspan="2"> </td>
+            <td colspan="2"><img src="https://github.com/user-attachments/assets/c9521241-595a-455e-a2d5-740a250cc5af"></td>
             <td>
         </tr>
         <tr>    
