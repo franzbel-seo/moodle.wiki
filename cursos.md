@@ -148,7 +148,7 @@
         </tr>
         <tr>    
             <td colspan="1">Mostrar libro de calificaciones a los estudiantes</td>
-            <td colspan="2"></td>
+            <td colspan="2"> <img src="https://github.com/user-attachments/assets/a8c6569d-878f-4fdb-bf3b-7ed78cf8fbe4"></td>
         </tr>
         <tr>    
             <td>Mostrar informes de actividad</td>
