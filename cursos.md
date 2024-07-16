@@ -82,7 +82,7 @@
         </tr>
         <tr>
             <td colspan="1">Mis cursos</td>
-            <td colspan="2"></td>
+            <td colspan="2"><img src="https://github.com/user-attachments/assets/4ff33dec-8699-48dd-8dee-b66afcac07da"></td>
         </tr>
         <tr>
             <th colspan="3">FORMATO DEL CURSO</th>
