@@ -47,6 +47,11 @@
             <td>La fecha de finalización del curso no restringe el acceso de estudiantes al curso. Determina si un curso se lista como finalizado en &quot;Mis cursos&quot;.</td>
         </tr>
         <tr>
+            <td>Calcula la fecha de finalización del curso a partir del número de secciones</td>
+            <td><input type="checkbox" checked></td>
+            <td>Si está habilitado, la fecha de fin del curso se calculará de forma automática a partir del número de secciones y de la fecha de inicio del curso(Disponible cuando el formato es semanal)</td>
+        </tr>
+        <tr>
             <td>Número ID del curso</td>
             <td></td>
             <td>Sólo es usado para conectar el curso con sistemas externos. Déjelo en blanco si no tiene un ID oficial de curso</td>
@@ -70,6 +75,148 @@
                 <li>Fuente: https://www.pexels.com/es-es </li>
             </ul>  
             </td>
+        </tr>
+        <tr>
+            <th colspan="3">FORMATO DEL CURSO</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Formato</td>
+            <td>Secciones personalizadas</td>
+            <td>
+            <strong>Secciones semanales</strong>: El curso se divide en secciones personalizables.
+            <br/><br/>
+            <strong>Secciones semanales</strong>: El curso se divide en secciones correspondientes a cada semana, comenzando desde la fecha de comienzo del curso
+            <br/><br/>
+            <strong>Actividad única</strong>: El curso contiene sólo una actividad o recurso.
+            <br/><br/>
+            <strong>Social</strong>: El curso está centrado alrededor de un foro principal en la página principal del curso. Se pueden añadir actividades y recursos adicionales usando el bloque de actividades "Social"
+            </td>
+        </tr>
+        <tr>    
+            <td>Número de secciones</td>
+            <td>4</td>
+            <td>Disponible cuando el formato es <strong>Secciones personalizadas</strong>  o <strong>Secciones semanales</strong></td>
+        </tr>
+        <tr>    
+            <td>Secciones ocultas</td>
+            <td>Las secciones ocultas son totalmente invisibles</td>
+            <td>
+            <strong>Las secciones ocultas son totalmente invisibles</strong>: Las secciones ocultas no se muestran en lo absoluto al estudiante.
+            <br/><br/>
+            <strong>Las secciones ocultas se muestran como no disponibles</strong>: Las secciones ocultas se muestran a los estudiantes como “no disponible” en la página del curso</td>
+        </tr>
+        <tr>    
+            <td>Paginación del curso</td>
+            <td>Mostrar todas las secciones en una página</td>
+            <td>Las secciones del curso se pueden mostrar en una página o se distribuyen en varias páginas.</td>
+        </tr>
+        <tr>
+            <th colspan="3">APARIENCIA</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Forzar idioma</td>
+            <td>No forzar</td>
+            <td>Hace que todos los menús y opciones de la asignatura aparezcan en un idioma determinado que el estudiante no puede cambiar</td>
+        </tr>
+        <tr>    
+            <td>Número de anuncios</td>
+            <td>5</td>
+            <td>El foro de anuncios tiene forzada la suscripción por defecto. Sólo profesores y otros usuarios con permisos adecuados pueden postear en él. 
+            <br/><br/>
+            Si no necesita un foro de anuncios, configure esto a cero. 
+            <br/><br/>
+            Este ajuste también determina cuántos anuncios recientes aparecerán en el bloque de avisos recientes</td>
+        </tr>
+        <tr>    
+            <td>Mostrar libro de calificaciones a los estudiantes</td>
+            <td>Si</td>
+            <td>Permitir a los estudiantes ver una lista de todas sus calificaciones en el curso.</td>
+        </tr>
+        <tr>    
+            <td>Mostrar informes de actividad</td>
+            <td>No</td>
+            <td>Permitir a los estudiantes ver sus propios registros de actividad a través de su página de perfil</td>
+        </tr>
+        <tr>    
+            <td>Mostrar fechas de actividad</td>
+            <td>Si</td>
+            <td>Permite mostrar en la página principal del curso las fechas de apertura y cierre de las actividades debajo de cada una de  ellas.
+            </td>
+        </tr>
+        <tr>
+            <th colspan="3">ARCHIVOS Y SUBIDA</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Tamaño máximo para archivos cargados por usuarios</td>
+            <td>20</td>
+            <td>Tamaño máximo que tiene permitido el estudiante en la subida de archivos al curso. Adicionalmente también se puede restringir aún más el tamaño de los archivos para cada actividad </td>
+        </tr>
+        <tr>
+            <th colspan="3">RASTREO Y FINALIZACIÓN</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Habilitar seguimiento del grado de finalización</td>
+            <td>Si</td>
+            <td>Si se habilita, usted puede configurar las condiciones de la finalización de la actividad y/o las condiciones de finalización del curso.</td>
+        </tr>
+        <tr>    
+            <td>Mostrar condiciones de finalización de actividad</td>
+            <td>Si</td>
+            <td>Mostrar condiciones de finalización de actividad en la página del curso</td>
+        </tr>
+        <tr>
+            <th colspan="3">GRUPOS</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Modo de grupo</td>
+            <td>No hay grupos</td>
+            <td>
+            Esta configuración tiene 3 opciones:
+            <br/><br/>
+            <strong>Sin grupos</strong>.
+            <br/><br/>
+            <strong>Grupos separados</strong>: Los estudiantes se dividen en grupos y sólo pueden ver el trabajo de su propio grupo.
+            <br/><br/>
+            <strong>Grupos visibles</strong>: Los estudiantes se dividen en grupos, pero pueden ver el trabajo de otros grupos
+            <br/><br/>
+            El modo de grupo definido a nivel del curso es el modo por defecto para todas las actividades dentro del curso. Si el modo de grupo se fuerza a nivel de curso, no se puede cambiar en ninguna actividad.
+</td>
+        </tr>
+        <tr>    
+            <td>Forzar el modo de grupo</td>
+            <td>No</td>
+            <td>El modo de grupo se fuerza para todas las actividades y no se puede cambiar en actividades específicas.</td>
+        </tr>
+        <tr>    
+            <td>Agrupamiento por defecto</td>
+            <td>Ninguno</td>
+            <td></td>
+        </tr>
+        <tr>
+            <th colspan="3">MARCAS</th>
+        </tr>
+        <tr>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
+        </tr>
+        <tr>    
+            <td>Marcas</td>
+            <td>Nivel inicial</td>
+            <td>Puede ser útil para ayudar a los estudiantes a encontrar el curso</td>
         </tr>
     </tbody>
 </table>
