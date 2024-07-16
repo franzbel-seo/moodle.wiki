@@ -161,6 +161,11 @@
             <td>Permite mostrar en la página principal del curso las fechas de apertura y cierre de las actividades debajo de cada una de  ellas.
             </td>
         </tr>
+        <tr>    
+            <td colspan="1">Mostrar fechas de actividad</td>
+            <td colspan="2"> </td>
+            
+        </tr>
         <tr>
             <th colspan="3">ARCHIVOS Y SUBIDA</th>
         </tr>
