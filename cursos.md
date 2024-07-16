@@ -67,9 +67,6 @@
             <td>Subir archivo</td>
             <td>El archivo de imagen del curso se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles en la página principal. Los administradores del sitio pueden permitir tipos de archivo adicionales y el uso de múltiples archivos. Si usa múltiples archivos, se mostrarán todos en la lista de cursos disponibles en la página principal.
             <ul>
-                <li>Relación de aspecto: 2.7 : 1</li>
-                <li>Ancho mínimo:  1024px</li>
-                <li>Imagen sugerida: 1024 X 379 px</li>
                 <li>Fuente: https://www.pexels.com/es-es </li>
             </ul>  
             </td>
