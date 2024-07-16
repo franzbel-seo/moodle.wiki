@@ -3,10 +3,10 @@
 <table>
     <tbody>
         <tr>
-            <td colspan="3">ASPECTOS GENERALES</td>
+            <th colspan="3">ASPECTOS GENERALES</th>
         </tr>
         <tr>
-            <td>Campo</td><td>Valor</td><td>Descripción</td>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
         </tr>
         <tr>
             <td>Nombre completo del curso</td>
@@ -52,11 +52,27 @@
             <td>Sólo es usado para conectar el curso con sistemas externos. Déjelo en blanco si no tiene un ID oficial de curso</td>
         </tr>
         <tr>
-            <td colspan="3">DESCRIPCIÓN</td>
+            <th colspan="3">DESCRIPCIÓN</th>
         </tr>
         <tr>
-            <td>Campo</td><td>Valor</td><td>Descripción</td>
+            <th>Campo</th><th>Valor</th><th>Descripción</th>
         </tr>
-
+        <tr>    
+            <td>Resumen del curso</td>
+            <td>Breve descripción...</td>
+            <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
+        </tr>
+        <tr>    
+            <td>Archivos del resumen del curso</td>
+            <td>Subir archivo</td>
+            <td>El archivo de imagen del curso se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles en la página principal. Los administradores del sitio pueden permitir tipos de archivo adicionales y el uso de múltiples archivos. Si usa múltiples archivos, se mostrarán todos en la lista de cursos disponibles en la página principal.
+            <ul>
+                <li>Relación de aspecto: 2.7 : 1</li>
+                <li>Ancho mínimo:  1024px</li>
+                <li>Imagen sugerida: 1024 X 379 px</li>
+                <li>Fuente: https://www.pexels.com/es-es </li>
+            </ul>  
+            </td>
+        </tr>
     </tbody>
 </table>
