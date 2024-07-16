@@ -64,7 +64,9 @@
         </tr>
         <tr>    
             <td>Archivos del resumen del curso</td>
-            <td>![pexels-suzyhazelwood-2272193](https://github.com/user-attachments/assets/c177785c-7db8-4f83-9f1a-8f85d6b95c61)</td>
+            <td>
+![pexels-suzyhazelwood-2272193](https://github.com/user-attachments/assets/c177785c-7db8-4f83-9f1a-8f85d6b95c61)
+</td>
             <td>El archivo de imagen del curso se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles en la página principal. Los administradores del sitio pueden permitir tipos de archivo adicionales y el uso de múltiples archivos. Si usa múltiples archivos, se mostrarán todos en la lista de cursos disponibles en la página principal.
             <ul>
                 <li>Relación de aspecto: 2.7 : 1</li>
