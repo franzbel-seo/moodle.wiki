@@ -95,3 +95,4 @@ Resultado
 ## BORRAR UNA CATEGORÍA
 > Administración del sitio > Cursos >  Administrar cursos y categorías 
 
+![borrar-categoria](https://github.com/user-attachments/assets/66d4decd-6b36-49ff-a33f-2c103cb4331e)
