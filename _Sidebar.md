@@ -1,1 +1,2 @@
 * [Categorias](categorias)
+* [Cursos](cursos)
