@@ -72,7 +72,7 @@
         </tr>     
         <tr>    
             <td>Archivos del resumen del curso</td>
-            <td><img src="https://github.com/user-attachments/assets/c177785c-7db8-4f83-9f1a-8f85d6b95c61"></td>
+            <td><img src="https://github.com/user-attachments/assets/9c76c53f-917f-44a7-8a85-ffdeec29f033"></td>
             <td>El archivo de imagen del curso se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles en la página principal.
             <ul>
                 <li>Fuente: https://www.pexels.com/es-es </li>
