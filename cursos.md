@@ -13,5 +13,43 @@
             <td>Historia del Periodismo</td>
             <td>El nombre del curso que se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles de la página principal</td>
         </tr>
+        <tr>
+            <td>Nombre corto del curso</td>
+            <td>HDP</td>
+            <td>El nombre a mostrar en zonas con espacio limitado. Debe ser único</td>
+        </tr>
+        <tr>
+            <td>Categoría de cursos</td>
+            <td>PREGRADO/COMUNICACIÓN SOCIAL</td>
+            <td>Este ajuste determina la categoría en la que aparecerá el curso en la lista de cursos</td>
+        </tr>
+        <tr>
+            <td>Visibilidad del curso</td>
+            <td>Mostrar</td>
+            <td>
+                <strong>Mostrar</strong>: El curso aparece en la lista de cursos y los estudiantes pueden acceder a él
+                <br/><br/>
+                <strong>Ocultar</strong>: Se limita el acceso a profesores y a usuarios con el permiso de ver cursos ocultos.
+            </td>
+        </tr>
+        <tr>
+            <td>Fecha de inicio del curso</td>
+            <td>Hoy</td>
+            <td>
+            Este ajuste determina el comienzo de la primera semana para un curso en formato semanal. También determina la fecha más temprana para la que existirá registro de las actividades del curso. 
+            <br/><br/>
+            Si se reinicia el curso y la fecha de inicio del curso se modifica, todas las fechas en el curso se trasladarán en relación a la nueva fecha de inicio.
+            </td>
+        </tr>
+        <tr>
+            <td>Fecha de finalización del curso</td>
+            <td>Hoy + 1 año</td>
+            <td>La fecha de finalización del curso no restringe el acceso de estudiantes al curso. Determina si un curso se lista como finalizado en &quot;Mis cursos&quot;.</td>
+        </tr>
+        <tr>
+            <td>Número ID del curso</td>
+            <td></td>
+            <td>Sólo es usado para conectar el curso con sistemas externos. Déjelo en blanco si no tiene un ID oficial de curso</td>
+        </tr>
     </tbody>
 </table>
