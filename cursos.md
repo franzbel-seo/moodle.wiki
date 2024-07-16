@@ -163,8 +163,7 @@
         </tr>
         <tr>    
             <td colspan="1">Mostrar fechas de actividad [Si]</td>
-            <td colspan="2"> </td>
-            
+            <td colspan="2"> <img src="https://github.com/user-attachments/assets/27db38e2-84c1-4f0d-adc6-d9bf07ba37c6"> </td>           
         </tr>
         <tr>
             <th colspan="3">ARCHIVOS Y SUBIDA</th>
