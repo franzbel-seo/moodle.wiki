@@ -64,9 +64,12 @@
         </tr>
         <tr>    
             <td>Resumen del curso</td>
-            <td>Breve descripción...</td>
+            <td>Descubre la rica historia del periodismo y su impacto en la sociedad. Este curso abarca desde los primeros periódicos hasta el periodismo digital contemporáneo, destacando los eventos y personajes clave que han definido el campo. Ideal para estudiantes interesados en comprender el pasado para informar mejor el futuro del periodismo</td>
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
         </tr>
+        <tr> 
+            <td colspan="3"></td>
+        </tr>     
         <tr>    
             <td>Archivos del resumen del curso</td>
             <td><img src="https://github.com/user-attachments/assets/c177785c-7db8-4f83-9f1a-8f85d6b95c61"></td>
