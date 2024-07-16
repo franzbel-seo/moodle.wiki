@@ -84,6 +84,10 @@ A veces puede resultar útil tener una subcategoría. Por ejemplo, es posible qu
 
 ## MOVER UNA CATEGORÍA
 
+Puede mover una categoría marcando la casilla a la izquierda de su nombre y luego seleccionando en el menú desplegable **'Mover las categorías seleccionadas a'**. Puede crear una subcategoría nueva y vacía haciendo clic en el ícono de acciones al lado a su nombre en Administración>Administración del sitio>Cursos>Administrar cursos y categorías. y seleccionando 'Crear nueva subcategoría'.
+
 ![mover-categoria-1](https://github.com/user-attachments/assets/0874c62c-af67-4a59-93c1-38ea5090e68c)
+
+Resultado 
 
 ![mover-categoria-2](https://github.com/user-attachments/assets/ec50209c-c89b-4bcf-897b-6bed9113a06e)
