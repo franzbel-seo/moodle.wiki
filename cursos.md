@@ -68,7 +68,7 @@
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
         </tr>
         <tr> 
-            <td colspan="3"></td>
+            <td colspan="3" style="text-align: center;"></td>
         </tr>     
         <tr>    
             <td>Archivos del resumen del curso</td>
