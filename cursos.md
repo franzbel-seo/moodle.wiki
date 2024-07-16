@@ -51,5 +51,12 @@
             <td></td>
             <td>Sólo es usado para conectar el curso con sistemas externos. Déjelo en blanco si no tiene un ID oficial de curso</td>
         </tr>
+        <tr>
+            <td colspan="3">DESCRIPCIÓN</td>
+        </tr>
+        <tr>
+            <td>Campo</td><td>Valor</td><td>Descripción</td>
+        </tr>
+
     </tbody>
 </table>
