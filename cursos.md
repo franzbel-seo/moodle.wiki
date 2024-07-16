@@ -69,7 +69,7 @@
         </tr>
         <tr> 
             <td>Página principal</td>
-            <td colspan="2"> <img src="https://github.com/user-attachments/assets/fadbba4d-b11b-49f9-97ef-b36fa66a7f06"></td>
+            <td colspan="2"> <img src="https://github.com/user-attachments/assets/9ca2b991-6354-4200-b1ca-30da4d32da3a"></td>
         </tr>     
         <tr>    
             <td>Archivos del resumen del curso</td>
