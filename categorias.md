@@ -7,11 +7,12 @@
 graph TD;
     PREGRADO-->id1[INGENIERÍA DE SISTEMAS];
     PREGRADO --> id2[COMUNICACIÓN SOCIAL];
+    PREGRADO --> id3[INGENIERÍA MATEMÁTICA];
     id2 --> id100[Historia del Periodismo];
     id2 --> id200[Producción Audiovisual];
-
-    POSTGRADO-->id3[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
-    POSTGRADO-->id4[DIPLOMADO EN EDUCACIÓN SUPERIOR];
+    id3 --> id300[Historia de las matemáticas]
+    POSTGRADO-->id4[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
+    POSTGRADO-->id5[DIPLOMADO EN EDUCACIÓN SUPERIOR];
     
 ```
 ## DESCRIPCIONES DE LAS CATEGORÍAS 
