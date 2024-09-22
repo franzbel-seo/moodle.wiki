@@ -1,4 +1,11 @@
-## CREAR UN CURSO
+## CREACIÓN DE CURSOS
+### CREACIÓN DE UN CURSO MANUALMENTE
+Un curso puede ser creado por el administrador del sitio  (O por alguien que tenga los permisos). Una vez que el curso tiene un profesor el también puede editar las opciones acá presentadas
+#### PROMPT
+```
+Ahora necesito una descripción breve para la asignatura: GASTRONOMÍA EN BOLIVIA.
+El objetivo es que se pueda buscar a la asignatura por el contenido de la descripción.
+```
 ### PLANIFICACIÓN INICIAL
 <table>
     <tbody>
