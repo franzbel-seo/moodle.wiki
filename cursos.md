@@ -158,7 +158,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             <td>Permitir a los estudiantes tener acceso a sus calificaciones del curso.</td>
         </tr>
         <tr>    
-            <td colspan="1">Mostrar libro de calificaciones a los estudiantes [No]</td>
+            <td colspan="1">Nota: Mostrar libro de calificaciones a los estudiantes [No]</td>
             <td colspan="2"> <img src="https://github.com/user-attachments/assets/a8c6569d-878f-4fdb-bf3b-7ed78cf8fbe4"></td>
         </tr>
         <tr>    
