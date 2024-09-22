@@ -1,6 +1,7 @@
 ## CATEGORÍAS DE CURSOS
 ### Hechos fundamentales
 1. Las categorías nos permiten organizar los cursos de la institución. 
+### CATEGORÍA POR DEFECTO
 
 ### EJEMPLO DE CATEGORIAS 
 ```mermaid
