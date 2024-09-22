@@ -3,8 +3,11 @@
 Un curso puede ser creado por el administrador del sitio  (O por alguien que tenga los permisos). Una vez que el curso tiene un profesor el también puede editar las opciones acá presentadas
 #### PROMPT
 ```
-Ahora necesito una descripción breve para la asignatura: GASTRONOMÍA EN BOLIVIA.
+Imagina que eres un Chef e Historiador Gastronómico especializado en la cocina boliviana, con un profundo conocimiento de sus ingredientes autóctonos, técnicas culinarias tradicionales y la historia detrás de los platos más representativos del país. Tienes una amplia experiencia en el uso de Moodle para la creación y gestión de cursos educativos. 
+
+Tu objetivo es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOLIVIA.
 El objetivo es que se pueda buscar a la asignatura por el contenido de la descripción.
+
 ```
 ### PLANIFICACIÓN INICIAL
 <table>
