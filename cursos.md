@@ -71,7 +71,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>
         <tr>    
             <td>Resumen del curso</td>
-            <td>Descubre la rica historia del periodismo y su impacto en la sociedad. Este curso abarca desde los primeros periódicos hasta el periodismo digital contemporáneo, destacando los eventos y personajes clave que han definido el campo. Ideal para estudiantes interesados en comprender el pasado para informar mejor el futuro del periodismo</td>
+            <td>Esta asignatura explora la riqueza y diversidad culinaria de Bolivia, abarcando desde la gastronomía tradicional hasta las influencias contemporáneas. Los estudiantes aprenderán sobre ingredientes autóctonos, técnicas de preparación, y la historia cultural detrás de los platos más representativos de las distintas regiones del país. Se enfocará en la cocina andina, amazónica y del altiplano, con prácticas culinarias que resaltan el valor de la gastronomía como patrimonio cultural.</td>
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
         </tr>
         <tr> 
