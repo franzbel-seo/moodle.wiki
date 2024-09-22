@@ -110,11 +110,11 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             <strong>Social</strong>: El curso está centrado alrededor de un foro principal en la página principal del curso. Se pueden añadir actividades y recursos adicionales usando el bloque de actividades "Social"
             </td>
         </tr>
-        <tr>    
+        <!-- <tr>    
             <td>Número de secciones</td>
             <td>4</td>
             <td>Disponible cuando el formato es <strong>Secciones personalizadas</strong>  o <strong>Secciones semanales</strong></td>
-        </tr>
+        </tr> -->
         <tr>    
             <td>Secciones ocultas</td>
             <td>Las secciones ocultas son totalmente invisibles</td>
