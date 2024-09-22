@@ -256,6 +256,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
 ![2  Opciones generales](https://github.com/user-attachments/assets/95d7e5a7-2d35-49c0-9b91-c35337eaede5)
 
 #### DESCRIPCIÓN
+![5  Descripcion](https://github.com/user-attachments/assets/128425b1-d576-4c49-b929-9f9e4ffef032)
 
 #### FORMATO DEL CURSO
 
