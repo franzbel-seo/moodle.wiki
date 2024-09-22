@@ -54,7 +54,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             <td>La fecha de finalización del curso no restringe el acceso de estudiantes al curso. Determina si un curso se lista como finalizado en &quot;Mis cursos&quot;.</td>
         </tr>
         <tr>
-            <td>Calcula la fecha de finalización del curso a partir del número de secciones</td>
+            <td>Calcula la fecha de finalización del curso a partir del número de secciones <strong>(PARA SECCIONES SEMANALES)</strong>  </td>
             <td><input type="checkbox" checked></td>
             <td>Si está habilitado, la fecha de fin del curso se calculará de forma automática a partir del número de secciones y de la fecha de inicio del curso(Disponible cuando el formato es semanal)</td>
         </tr>
