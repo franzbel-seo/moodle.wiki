@@ -2,6 +2,7 @@
 ### Hechos fundamentales
 1. Las categorías nos permiten organizar los cursos de la institución. 
 ### CATEGORÍA POR DEFECTO
+![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
 
 ### EJEMPLO DE CATEGORIAS 
 ```mermaid
