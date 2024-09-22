@@ -1,8 +1,6 @@
 ## CATEGORÍAS DE CURSOS
 ### UTILIDAD DE LAS CATEGORÍAS
 1. Las categorías nos permiten organizar los cursos de la institución. 
-### CATEGORÍA POR DEFECTO
-![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
 
 ### EJEMPLO DE CATEGORIAS 
 ```mermaid
@@ -19,9 +17,12 @@ graph TD;
     id2-->id7[DIPLOMADO EN EDUCACIÓN SUPERIOR];
     id6-->id8[PLATAFORMAS EDUCATIVAS, MOODLE Y RECURSOS OPEN SOURCE];
 ```
-## DESCRIPCIONES DE LAS CATEGORÍAS 
+### CATEGORÍA POR DEFECTO
+![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
+
+### DESCRIPCIONES DE LAS CATEGORÍAS 
 Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
-### PROMPT:
+#### PROMPT:
 ```
 Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es generar una descripción corta para las categorías de una institución educativa. La jerarquía de categorías es la siguiente:
 
@@ -34,7 +35,7 @@ Eres un administrador de Moodle con varios años de experiencia en la gestión d
 1.2.1 DIPLOMADO EN COMPETENCIAS TIC Y TAC
 1.2.2 DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR
 ```
-### DESCRIPCIONES
+### DESCRIPCIONES GENERADAS
 #### PREGRADO
 ```
 Programas de formación universitaria diseñados para proporcionar a los estudiantes una base sólida en diversas disciplinas, preparándolos para el mercado laboral y estudios avanzados.
