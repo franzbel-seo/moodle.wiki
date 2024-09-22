@@ -76,7 +76,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>    
         <tr>    
             <td>Archivos del resumen del curso</td>
-            <td><img src="https://github.com/user-attachments/assets/9c76c53f-917f-44a7-8a85-ffdeec29f033"></td>
+            <td><img src="https://github.com/user-attachments/assets/598bf077-a4a1-4700-be20-868e9a44d40f"></td>
             <td>El archivo de imagen del curso se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles en la página principal.
             <ul>
                 <li>Fuente: https://www.pexels.com/es-es </li>
