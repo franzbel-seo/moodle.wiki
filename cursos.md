@@ -17,17 +17,17 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>
         <tr>
             <td>Nombre completo del curso</td>
-            <td>Historia del Periodismo</td>
+            <td>GASTRONOMÍA EN BOLIVIA</td>
             <td>El nombre del curso que se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles de la página principal</td>
         </tr>
         <tr>
             <td>Nombre corto del curso</td>
-            <td>HDP</td>
+            <td>GAS-100</td>
             <td>El nombre a mostrar en zonas con espacio limitado. Debe ser único</td>
         </tr>
         <tr>
             <td>Categoría de cursos</td>
-            <td>PREGRADO/COMUNICACIÓN SOCIAL</td>
+            <td>SUPERIOR/PREGRADO/GASTRONOMÍA</td>
             <td>Este ajuste determina la categoría en la que aparecerá el curso en la lista de cursos</td>
         </tr>
         <tr>
