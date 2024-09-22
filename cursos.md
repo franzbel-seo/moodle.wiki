@@ -73,11 +73,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             <td>Resumen del curso</td>
             <td>Esta asignatura explora la riqueza y diversidad culinaria de Bolivia, abarcando desde la gastronomía tradicional hasta las influencias contemporáneas. Los estudiantes aprenderán sobre ingredientes autóctonos, técnicas de preparación, y la historia cultural detrás de los platos más representativos de las distintas regiones del país. Se enfocará en la cocina andina, amazónica y del altiplano, con prácticas culinarias que resaltan el valor de la gastronomía como patrimonio cultural.</td>
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
-        </tr>
-        <tr> 
-            <td>Página principal</td>
-            <td colspan="2"> <img src="https://github.com/user-attachments/assets/9ca2b991-6354-4200-b1ca-30da4d32da3a"></td>
-        </tr>     
+        </tr>    
         <tr>    
             <td>Archivos del resumen del curso</td>
             <td><img src="https://github.com/user-attachments/assets/9c76c53f-917f-44a7-8a85-ffdeec29f033"></td>
@@ -87,6 +83,10 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             </ul>  
             </td>
         </tr>
+                <tr> 
+            <td>Nota: Página principal</td>
+            <td colspan="2"> <img src="https://github.com/user-attachments/assets/9ca2b991-6354-4200-b1ca-30da4d32da3a"></td>
+        </tr> 
         <tr>
             <td colspan="1">Mis cursos</td>
             <td colspan="2"><img src="https://github.com/user-attachments/assets/4ff33dec-8699-48dd-8dee-b66afcac07da"></td>
