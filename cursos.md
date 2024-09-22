@@ -124,7 +124,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             <strong>Las secciones ocultas se muestran como no disponibles</strong>: Las secciones ocultas se muestran a los estudiantes como “no disponible” en la página del curso</td>
         </tr>
         <tr>    
-            <td colspan="1">Secciones ocultas [Las secciones ocultas se muestran como no disponibles]</td>
+            <td colspan="1">Nota: Secciones ocultas [Las secciones ocultas se muestran como no disponibles]</td>
             <td colspan="2"><img src="https://github.com/user-attachments/assets/c9521241-595a-455e-a2d5-740a250cc5af"></td>
         </tr>
         <tr>    
