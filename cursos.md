@@ -173,7 +173,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
             </td>
         </tr>
         <tr>    
-            <td colspan="1">Mostrar fechas de actividad [Si]</td>
+            <td colspan="1">Nota: Mostrar fechas de actividad [Si]</td>
             <td colspan="2"> <img src="https://github.com/user-attachments/assets/27db38e2-84c1-4f0d-adc6-d9bf07ba37c6"> </td>           
         </tr>
         <tr>
