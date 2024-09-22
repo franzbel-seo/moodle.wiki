@@ -250,3 +250,18 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
 
 ### CREAR EL CURSO
 >Administración del sitio>Cursos>Crear un nuevo curso
+#### GENERAL
+
+#### DESCRIPCIÓN
+
+#### FORMATO DEL CURSO
+
+#### APARIENCIA
+
+#### ARCHIVOS Y SUBIDA
+
+#### RASTREO DE FINALIZACIÓN
+
+#### GRUPOS
+
+#### MARCAS
