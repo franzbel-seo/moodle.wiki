@@ -259,13 +259,19 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
 ![5  Descripcion](https://github.com/user-attachments/assets/128425b1-d576-4c49-b929-9f9e4ffef032)
 
 #### FORMATO DEL CURSO
+![6  Formato-curso](https://github.com/user-attachments/assets/bf46aa78-6c6e-4918-83bc-2286749daa55)
 
 #### APARIENCIA
+![7  Apariencia](https://github.com/user-attachments/assets/81f8be36-98c7-4b44-bf5f-be24cf8693f5)
 
 #### ARCHIVOS Y SUBIDA
+![8  Archivos y subida](https://github.com/user-attachments/assets/980bb94e-f9c9-41e9-8d8e-9cbd76edf9ed)
 
 #### RASTREO DE FINALIZACIÓN
+![9  Rastreo-de-finalizacion](https://github.com/user-attachments/assets/8f14390d-d37d-476f-a9bc-4364df567150)
 
 #### GRUPOS
+![10  Grupos](https://github.com/user-attachments/assets/47209064-afb1-4fdf-822e-2971c233c69d)
 
 #### MARCAS
+![11  Marcas](https://github.com/user-attachments/assets/fb3d5ea9-4ad1-49dd-b7a8-c5ac8853ee10)
