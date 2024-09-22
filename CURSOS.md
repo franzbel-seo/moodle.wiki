@@ -74,7 +74,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>
         <tr>    
             <td>Resumen del curso</td>
-            <td>Esta asignatura explora la riqueza y diversidad culinaria de Bolivia, abarcando desde la gastronomía tradicional hasta las influencias contemporáneas. Los estudiantes aprenderán sobre ingredientes autóctonos, técnicas de preparación, y la historia cultural detrás de los platos más representativos de las distintas regiones del país. Se enfocará en la cocina andina, amazónica y del altiplano, con prácticas culinarias que resaltan el valor de la gastronomía como patrimonio cultural.</td>
+            <td>Esta asignatura explora a fondo la diversidad culinaria de Bolivia, destacando los ingredientes autóctonos, las técnicas tradicionales y la evolución histórica de los platos más representativos de cada región. A través de un enfoque teórico-práctico, los estudiantes aprenderán sobre la importancia cultural de la cocina andina, amazónica y altiplánica, y su impacto en la gastronomía moderna. Utilizando la plataforma Moodle, se proporcionarán recursos interactivos, recetas auténticas y análisis culturales para que los alumnos comprendan el valor del patrimonio culinario boliviano.</td>
             <td>Una breve descripción de su curso. Se podrá buscar el curso por el contenido añadido aquí.</td>
         </tr>    
         <tr>    
