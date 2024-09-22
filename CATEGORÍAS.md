@@ -3,6 +3,8 @@
 1. Las categorías nos permiten organizar los cursos de la institución. 
 
 ### CATEGORÍA POR DEFECTO
+La categoría de curso por defecto en un nuevo sitio Moodle es "Categoría 1" (aunque se puede cambiar el nombre). Un administrador puede colocar todos los cursos en la categoría 1. Sin embargo, a los profesores y estudiantes les resultará más fácil encontrar sus clases si están organizadas en categorías descriptivas.
+
 ![categoria-por-defecto](https://github.com/user-attachments/assets/54d1c704-ac88-4399-ba25-a7b8a334f8c4)
 
 ### PLANIFICACIÓN DE CATEGORIAS
