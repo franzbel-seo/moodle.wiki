@@ -47,7 +47,7 @@ Programa que forma profesionales versátiles en el campo de la comunicación mas
 ```
 #### GASTRONOMÍA
 ``` 
-
+Programa dedicado al arte culinario, la gestión de alimentos y bebidas, y la innovación en cocina internacional y local.
 ``` 
 #### POSTGRADO
 ```
