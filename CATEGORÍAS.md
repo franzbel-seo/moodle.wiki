@@ -3,7 +3,8 @@
 1. Las categorías nos permiten organizar los cursos de la institución. 
 
 ### CATEGORÍA POR DEFECTO
-![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
+![categoria-por-defecto](https://github.com/user-attachments/assets/54d1c704-ac88-4399-ba25-a7b8a334f8c4)
+
 
 ### PLANIFICACIÓN DE CATEGORIAS
 ![planificacion-categorias-curso](https://github.com/user-attachments/assets/5cbf4df6-9bfd-4129-8b0d-5563a0816cdf)
