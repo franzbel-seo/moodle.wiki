@@ -1,2 +1,2 @@
-* [Categorias](CATEGORÍAS)
-* [Cursos](CURSOS)
+* [Categorías](CATEGORÍAS)
+* [Creación manual de un Curso](CURSOS)
