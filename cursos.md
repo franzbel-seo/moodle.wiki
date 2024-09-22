@@ -250,7 +250,10 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
 
 ### CREAR EL CURSO
 >Administración del sitio>Cursos>Crear un nuevo curso
+![1  Opcion -crear-curso](https://github.com/user-attachments/assets/26ab21d4-d8d4-452c-af91-4345542c4d27)
+
 #### GENERAL
+![2  Opciones generales](https://github.com/user-attachments/assets/95d7e5a7-2d35-49c0-9b91-c35337eaede5)
 
 #### DESCRIPCIÓN
 
