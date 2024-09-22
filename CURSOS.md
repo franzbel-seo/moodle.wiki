@@ -24,7 +24,7 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Nombre corto del curso</td>
-            <td>GAS-100</td>
+            <td>BOL</td>
             <td>El nombre a mostrar en zonas con espacio limitado. Debe ser único</td>
         </tr>
         <tr>
