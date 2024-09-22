@@ -6,6 +6,7 @@
 ![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
 
 ### PLANIFICACIÓN DE CATEGORIAS
+![planificacion-categorias-curso](https://github.com/user-attachments/assets/a9e9bb70-987a-410d-839a-c63fcd05a6b6)
 
 ### DESCRIPCIONES DE LAS CATEGORÍAS 
 Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
