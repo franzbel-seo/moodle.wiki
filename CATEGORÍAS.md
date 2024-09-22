@@ -9,7 +9,7 @@
 ![planificacion-categorias-curso](https://github.com/user-attachments/assets/5cbf4df6-9bfd-4129-8b0d-5563a0816cdf)
 
 ### DESCRIPCIONES DE LAS CATEGORÍAS 
-Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
+Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de ChatGPT. 
 #### PROMPT:
 ```
 Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es generar una descripción corta para las categorías de una institución educativa. La jerarquía de categorías es la siguiente:
