@@ -27,7 +27,7 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>
         <tr>
             <td>Categoría de cursos</td>
-            <td>SUPERIOR/PREGRADO/GASTRONOMÍA</td>
+            <td>PREGRADO/GASTRONOMÍA</td>
             <td>Este ajuste determina la categoría en la que aparecerá el curso en la lista de cursos</td>
         </tr>
         <tr>
