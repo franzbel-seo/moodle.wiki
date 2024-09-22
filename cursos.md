@@ -85,11 +85,11 @@ El objetivo es que se pueda buscar a la asignatura por el contenido de la descri
         </tr>
                 <tr> 
             <td>Nota: Página principal</td>
-            <td colspan="2"> <img src="https://github.com/user-attachments/assets/9ca2b991-6354-4200-b1ca-30da4d32da3a"></td>
+            <td colspan="2"> <img src="https://github.com/user-attachments/assets/b3aa4311-cb47-4531-816d-76a50ea21ef8"></td>
         </tr> 
         <tr>
             <td colspan="1">Nota: Mis cursos</td>
-            <td colspan="2"><img src="https://github.com/user-attachments/assets/4ff33dec-8699-48dd-8dee-b66afcac07da"></td>
+            <td colspan="2"><img src="https://github.com/user-attachments/assets/bb5d96df-3a3f-4e88-bd45-0577146f1296"></td>
         </tr>
         <tr>
             <th colspan="3">FORMATO DEL CURSO</th>
