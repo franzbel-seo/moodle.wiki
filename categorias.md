@@ -2,23 +2,10 @@
 ### UTILIDAD DE LAS CATEGORÍAS
 1. Las categorías nos permiten organizar los cursos de la institución. 
 
-### EJEMPLO DE CATEGORIAS 
-```mermaid
-graph TD;
-    PRINCIPAL--> id1[PREGRADO]
-    PRINCIPAL--> id2[POSTGRADO]
-    id1-->id3[INGENIERÍA DE SISTEMAS];
-    id1 --> id4[COMUNICACIÓN SOCIAL];
-    id1 --> id5[GASTRONOMÍA];
-    id3 --> id100[Programación I];
-    id4 --> id200[Producción Audiovisual];
-    id5 --> id300[Gastronomía en Bolivia];
-    id2-->id6[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
-    id2-->id7[DIPLOMADO EN EDUCACIÓN SUPERIOR];
-    id6-->id8[PLATAFORMAS EDUCATIVAS, MOODLE Y RECURSOS OPEN SOURCE];
-```
 ### CATEGORÍA POR DEFECTO
 ![categoria-por-defecto](https://github.com/user-attachments/assets/e88f7a9d-377f-492c-8089-e8d9b9bb1e23)
+
+### PLANIFICACIÓN DE CATEGORIAS
 
 ### DESCRIPCIONES DE LAS CATEGORÍAS 
 Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
