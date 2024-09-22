@@ -5,26 +5,29 @@
 ### EJEMPLO DE CATEGORIAS 
 ```mermaid
 graph TD;
-    PREGRADO-->id1[INGENIERÍA DE SISTEMAS];
-    PREGRADO --> id2[COMUNICACIÓN SOCIAL];
-    PREGRADO --> id3[INGENIERÍA MATEMÁTICA];
-    id2 --> id100[Historia del Periodismo];
-    id2 --> id200[Producción Audiovisual];
-    id3 --> id300[Historia de las matemáticas]
-    POSTGRADO-->id4[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
-    POSTGRADO-->id5[DIPLOMADO EN EDUCACIÓN SUPERIOR];
-    
+    PRINCIPAL--> id1[PREGRADO]
+    PRINCIPAL--> id2[POSTGRADO]
+    id1-->id3[INGENIERÍA DE SISTEMAS];
+    id1 --> id4[COMUNICACIÓN SOCIAL];
+    id1 --> id5[GASTRONOMÍA];
+    id3 --> id100[Programación I];
+    id4 --> id200[Producción Audiovisual];
+    id5 --> id300[Gastronomía en Bolivia];
+    id2-->id6[DIPLOMADO EN COMPETENCIAS TIC Y TAC];
+    id2-->id7[DIPLOMADO EN EDUCACIÓN SUPERIOR];
+    id6-->id8[PLATAFORMAS EDUCATIVAS, MOODLE Y RECURSOS OPEN SOURCE];
 ```
 ## DESCRIPCIONES DE LAS CATEGORÍAS 
 Al momento de crear categorías necesitaremos una descripción para cada una de ellas. Para poder crear las descripciones haremos uso de un LLM. 
 ### PROMPT:
 ```
-Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es generar una descripción corta para las categorías de una institución. La jerarquía de categorías es la siguiente:
+Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es generar una descripción corta para las categorías de una institución educativa. La jerarquía de categorías es la siguiente:
 
 1. SUPERIOR
 1.1 PREGRADO
 1.1.1 INGENIERÍA DE SISTEMAS
 1.1.2 COMUNICACIÓN SOCIAL
+1.1.3 GASTRONOMÍA
 1.2 POSTGRADO
 1.2.1 DIPLOMADO EN COMPETENCIAS TIC Y TAC
 1.2.2 DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR
@@ -42,6 +45,10 @@ Programa que combina informática y gestión de tecnologías. Forma profesionale
 ```
 Programa que forma profesionales versátiles en el campo de la comunicación masiva y estratégica. Los estudiantes exploran áreas como periodismo, producción audiovisual, comunicación organizacional, publicidad y relaciones públicas. Desarrollan habilidades en redacción, investigación, manejo de medios digitales, análisis crítico de la información y creación de contenidos multiplataforma. La carrera prepara a los graduados para roles en medios de comunicación, agencias de publicidad, departamentos de comunicación corporativa, organizaciones no gubernamentales y emprendimientos en el sector de la comunicación digital. Enfatiza la comprensión de los procesos comunicativos en la era digital, la ética en la comunicación y la capacidad de adaptar mensajes a diversos públicos y plataformas.
 ```
+#### GASTRONOMÍA
+``` 
+
+``` 
 #### POSTGRADO
 ```
 Programas de especialización y profundización para profesionales graduados.
