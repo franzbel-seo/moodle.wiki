@@ -12,15 +12,17 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
 <table>
     <tbody>
         <tr>
-            <th colspan="3">ASPECTOS GENERALES</th>
+            <th colspan="3">GENERAL</th>
         </tr>
         <tr>
             <th>Campo</th><th>Valor</th><th>Descripción</th>
         </tr>
         <tr>
-            <td>Nombre completo del curso</td>
-            <td>GASTRONOMÍA EN BOLIVIA</td>
-            <td>El nombre del curso que se muestra en &quot;Mis cursos&quot; y en la lista de cursos disponibles de la página principal</td>
+            <td>Nombre de usuario</td>
+            <td>juanp</td>
+            <td>
+            El usuario utilizará este nombre de usuario para iniciar sesión en la instancia de Moodle. Debe ser único. Esto se puede cambiar. El nombre de un usuario solo puede contener letras minúsculas, números, guiones "-", guiones bajos "_", puntos "." o un carácter arroba "@", a menos que habilite "Permitir caracteres extendidos en los nombres de usuario" (Administración del sitio > Seguridad > Políticas del sitio)
+            </td>
         </tr>
         <tr>
             <td>Nombre corto del curso</td>
