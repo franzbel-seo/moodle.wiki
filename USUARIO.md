@@ -189,3 +189,16 @@
         </tr>        
     </tbody>
 </table>
+
+### CREAR UN USUARIO
+#### CREAR UN NUEVO USUARIO
+
+#### GENERAL
+
+#### IMAGEN
+
+#### NOMBRES ADICIONALES
+
+#### INTERESES
+
+#### OPCIONAL
