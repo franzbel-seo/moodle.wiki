@@ -36,17 +36,8 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Generar contraseña y notificar al usuario</td>
-            <td><input type="checkbox" checked></td>
+            <td><input type="checkbox"></td>
             <td>Moodle generará una contraseña temporal y enviará un correo electrónico al usuario con instrucciones sobre cómo iniciar sesión y cambiarla.</td>
-        </tr>
-        <tr>
-            <td>Fecha de inicio del curso</td>
-            <td>Hoy</td>
-            <td>
-            Este ajuste determina el comienzo de la primera semana para un curso en formato semanal. También determina la fecha más temprana para la que existirá registro de las actividades del curso. 
-            <br/><br/>
-            Si se reinicia el curso y la fecha de inicio del curso se modifica, todas las fechas en el curso se trasladarán en relación a la nueva fecha de inicio.
-            </td>
         </tr>
         <tr>
             <td>Nueva contraseña</td>
@@ -59,9 +50,24 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
             <td>Se le pide al usuario que cambie su contraseña en el próximo acceso.</td>
         </tr>
         <tr>
-            <td>Número ID del curso</td>
-            <td></td>
-            <td>Sólo es usado para conectar el curso con sistemas externos. Déjelo en blanco si no tiene un ID oficial de curso</td>
+            <td>Nombre</td>
+            <td>Juan</td>
+            <td>Nombre del usuario</td>
+        </tr>
+        <tr>
+            <td>Apellido(s)</td>
+            <td>Perez</td>
+            <td>Apellidos del usuario</td>
+        </tr>
+        <tr>
+            <td>Apellido(s)</td>
+            <td>Perez</td>
+            <td>Apellidos del usuario</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
         </tr>
         <tr>
             <th colspan="3">DESCRIPCIÓN</th>
