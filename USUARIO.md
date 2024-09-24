@@ -46,7 +46,7 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Forzar cambio de contraseña</td>
-            <td><input type="checkbox" checked></td>
+            <td><input type="checkbox"></td>
             <td>Se le pide al usuario que cambie su contraseña en el próximo acceso.</td>
         </tr>
         <tr>
