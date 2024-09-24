@@ -1,13 +1,5 @@
 ## CREACIÓN MANUAL DE USUARIO
-### HOLA
 
-#### PROMPT
-```
-Imagina que eres un Chef e Historiador Gastronómico especializado en la cocina boliviana, con un profundo conocimiento de sus ingredientes autóctonos, técnicas culinarias tradicionales y la historia detrás de los platos más representativos del país. Tienes una amplia experiencia en el uso de Moodle para la creación y gestión de cursos educativos. 
-
-Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOLIVIA. El objetivo es que se pueda buscar a la asignatura por el contenido de esta descripción.
-
-```
 ### PLANIFICACIÓN INICIAL
 <table>
     <tbody>
@@ -21,7 +13,7 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
             <td>Nombre de usuario</td>
             <td>juanp</td>
             <td>
-            El usuario utilizará este nombre de usuario para iniciar sesión en la instancia de Moodle. Debe ser único. Este se puede cambiar. El nombre de un usuario solo puede contener letras minúsculas, números, guiones "-", guiones bajos "_", puntos "." o un carácter arroba "@", a menos que habilite "Permitir caracteres extendidos en los nombres de usuario" (Administración del sitio > Seguridad > Políticas del sitio)
+            El usuario utilizará este nombre de usuario para iniciar sesión en la instancia de Moodle. Este se puede cambiar. El nombre de un usuario solo puede contener letras minúsculas, números, guiones "-", guiones bajos "_", puntos "." o un carácter arroba "@", a menos que habilite "Permitir caracteres extendidos en los nombres de usuario" (Administración del sitio > Seguridad > Políticas del sitio)
             </td>
         </tr>
         <tr>
@@ -31,7 +23,9 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Cuenta suspendida</td>
-            <td><input type="checkbox"></td>
+            <td>
+                <input type="checkbox">
+            </td>
             <td>Las cuentas de usuario suspendidas no pueden iniciar sesión</td>
         </tr>
         <tr>
