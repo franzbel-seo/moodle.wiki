@@ -192,13 +192,19 @@
 
 ### CREAR UN USUARIO
 #### CREAR UN NUEVO USUARIO
+![1  Opcion-crear-nuevo](https://github.com/user-attachments/assets/911de0d7-2bf9-4f92-8355-17bc4387e9ad)
 
 #### GENERAL
+![2 general](https://github.com/user-attachments/assets/0c8ddf8f-c562-41c2-a6fc-3206568f44a9)
 
 #### IMAGEN
+![3  Imagen](https://github.com/user-attachments/assets/f744f29b-0389-4969-87c6-2111a43e2cc8)
 
 #### NOMBRES ADICIONALES
+![4  nombres-adicionales](https://github.com/user-attachments/assets/d917b54d-675d-4c45-ad4b-75ca5161a6db)
 
 #### INTERESES
+![5  intereses](https://github.com/user-attachments/assets/6dcadb11-5e44-4b93-928c-bc0ac564ef9a)
 
 #### OPCIONAL
+![6 opcional](https://github.com/user-attachments/assets/c2e76b72-a102-4f15-8830-29e9988a7362)
