@@ -21,27 +21,23 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
             <td>Nombre de usuario</td>
             <td>juanp</td>
             <td>
-            El usuario utilizará este nombre de usuario para iniciar sesión en la instancia de Moodle. Debe ser único. Esto se puede cambiar. El nombre de un usuario solo puede contener letras minúsculas, números, guiones "-", guiones bajos "_", puntos "." o un carácter arroba "@", a menos que habilite "Permitir caracteres extendidos en los nombres de usuario" (Administración del sitio > Seguridad > Políticas del sitio)
+            El usuario utilizará este nombre de usuario para iniciar sesión en la instancia de Moodle. Debe ser único. Este se puede cambiar. El nombre de un usuario solo puede contener letras minúsculas, números, guiones "-", guiones bajos "_", puntos "." o un carácter arroba "@", a menos que habilite "Permitir caracteres extendidos en los nombres de usuario" (Administración del sitio > Seguridad > Políticas del sitio)
             </td>
         </tr>
         <tr>
-            <td>Nombre corto del curso</td>
-            <td>BOL</td>
-            <td>El nombre a mostrar en zonas con espacio limitado. Debe ser único</td>
+            <td>Escoger un método de identificación:</td>
+            <td>Cuentas manuales</td>
+            <td>La configuración especifica cómo comprobará Moodle si la contraseña especificada por el usuario es correcta. Las cuentas creadas por un administrador utilizan el método de Cuentas manuales.</td>
         </tr>
         <tr>
-            <td>Categoría de cursos</td>
-            <td>PREGRADO/GASTRONOMÍA</td>
-            <td>Este ajuste determina la categoría en la que aparecerá el curso en la lista de cursos</td>
+            <td>Cuenta suspendida</td>
+            <td><input type="checkbox"></td>
+            <td>Las cuentas de usuario suspendidas no pueden iniciar sesión</td>
         </tr>
         <tr>
-            <td>Visibilidad del curso</td>
-            <td>Mostrar</td>
-            <td>
-                <strong>Mostrar</strong>: El curso aparece en la lista de cursos y los estudiantes pueden acceder a él
-                <br/><br/>
-                <strong>Ocultar</strong>: Se limita el acceso a profesores y a usuarios con el permiso de ver cursos ocultos.
-            </td>
+            <td>Generar contraseña y notificar al usuario</td>
+            <td><input type="checkbox"></td>
+            <td>Moodle generará una contraseña temporal y enviará un correo electrónico al usuario con instrucciones sobre cómo iniciar sesión y cambiarla.</td>
         </tr>
         <tr>
             <td>Fecha de inicio del curso</td>
@@ -53,14 +49,14 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
             </td>
         </tr>
         <tr>
-            <td>Fecha de finalización del curso</td>
-            <td>Hoy + 1 año</td>
-            <td>La fecha de finalización del curso no restringe el acceso de estudiantes al curso. Determina si un curso se lista como finalizado en &quot;Mis cursos&quot;.</td>
+            <td>Nueva contraseña</td>
+            <td>Ucb.1234</td>
+            <td>Esta es la contraseña del usuario. Está sujeta a la política de contraseñas que se encuentra en las Políticas del sitio. El usuario puede cambiar su contraseña a través del menú Usuario > Preferencias.</td>
         </tr>
         <tr>
-            <td>Calcula la fecha de finalización del curso a partir del número de secciones <strong>(PARA SECCIONES SEMANALES)</strong>  </td>
-            <td><input type="checkbox" checked></td>
-            <td>Si está habilitado, la fecha de fin del curso se calculará de forma automática a partir del número de secciones y de la fecha de inicio del curso(Disponible cuando el formato es semanal)</td>
+            <td>Forzar cambio de contraseña</td>
+            <td><input type="checkbox"></td>
+            <td>Se le pide al usuario que cambie su contraseña en el próximo acceso.</td>
         </tr>
         <tr>
             <td>Número ID del curso</td>
