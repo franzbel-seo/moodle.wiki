@@ -81,12 +81,12 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Ciudad</td>
-            <td>juanp@ucb.edu.bo</td>
+            <td></td>
             <td>Ciudad del usuario</td>
         </tr>
         <tr>
             <td>Seleccione su país</td>
-            <td>juanp@ucb.edu.bo</td>
+            <td></td>
             <td>País del usuario</td>
         </tr>
         <tr>
