@@ -60,9 +60,44 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
             <td>Apellidos del usuario</td>
         </tr>
         <tr>
-            <td>Apellido(s)</td>
-            <td>Perez</td>
-            <td>Apellidos del usuario</td>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
+        </tr>
+        <tr>
+            <td>Visibilidad del correo electrónico</td>
+            <td>Visible para los participantes del curso</td>
+            <td>
+            <strong>Oculto</strong>: sólo los usuarios con los permisos correspondientes, como los profesores, pueden ver tu dirección de correo electrónico.
+            <br/><br/>
+            <strong>Visible para todos</strong>: todos los usuarios del sitio pueden ver su dirección de correo electrónico.
+            <br/><br/>
+            <strong>Visible para los participantes del curso</strong>: Sólo los participantes de los cursos en los que está inscrito pueden ver su dirección de correo electrónico.</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
+        </tr>
+        <tr>
+            <td>Dirección de correo</td>
+            <td>juanp@ucb.edu.bo</td>
+            <td>Dirección de correo del usuario</td>
         </tr>
         <tr>
             <td>Dirección de correo</td>
