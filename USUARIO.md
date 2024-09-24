@@ -36,7 +36,7 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Generar contraseña y notificar al usuario</td>
-            <td><input type="checkbox"></td>
+            <td><input type="checkbox" checked></td>
             <td>Moodle generará una contraseña temporal y enviará un correo electrónico al usuario con instrucciones sobre cómo iniciar sesión y cambiarla.</td>
         </tr>
         <tr>
@@ -55,7 +55,7 @@ Tu tarea es crear una descripción breve para la asignatura: GASTRONOMÍA EN BOL
         </tr>
         <tr>
             <td>Forzar cambio de contraseña</td>
-            <td><input type="checkbox"></td>
+            <td><input type="checkbox" checked></td>
             <td>Se le pide al usuario que cambie su contraseña en el próximo acceso.</td>
         </tr>
         <tr>
