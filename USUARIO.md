@@ -46,17 +46,17 @@
         <tr>
             <td>Nombre</td>
             <td>Juan</td>
-            <td>Nombre del usuario</td>
+            <td>Nombre del usuario. Se muestra junto con el apellido en mensajes, publicaciones en foros, listas de participantes, informes y en cualquier lugar donde se muestre información sobre el usuario en la página.</td>
         </tr>
         <tr>
             <td>Apellido(s)</td>
             <td>Perez</td>
-            <td>Apellidos del usuario</td>
+            <td>Apellidos del usuario. Se muestra junto con el nombre en mensajes, publicaciones en foros, listas de participantes, informes y en cualquier lugar donde se muestre información sobre el usuario en la página.</td>
         </tr>
         <tr>
             <td>Dirección de correo</td>
             <td>juanp@ucb.edu.bo</td>
-            <td>Dirección de correo del usuario</td>
+            <td>Dirección de correo del usuario. Los avisos de restablecimiento de contraseña, resúmenes del foro y otros mensajes se envían a esta dirección de correo electrónico desde el sitio Moodle.</td>
         </tr>
         <tr>
             <td>Visibilidad del correo electrónico</td>
@@ -86,7 +86,7 @@
         <tr>
             <td>Zona horaria</td>
             <td>Zona horaria del servidor</td>
-            <td>Dirección de correo del usuario</td>
+            <td>Esta configuración se utiliza para ajustar los horarios de los mensajes y las fechas de entrega de tareas/exámenes para que coincidan con la hora local del usuario.</td>
         </tr>
         <tr>
             <td>Idioma preferido</td>
@@ -107,7 +107,7 @@
         <tr>    
             <td>Imagen nueva</td>
             <td></td>
-            <td>La imagen del usuario. La imagen será recortada a un cuadrado y escalada a 100 x 100 pixeles.</td>
+            <td>La imagen del usuario. Se puede mostrar junto a su nombre y junto a cualquier contenido que haya publicado en actividades de Moodle, como el foro. La imagen será recortada a un cuadrado y escalada a 100 x 100 pixeles.</td>
         </tr>    
         <tr>    
             <td>Descripción de la imagen</td>
