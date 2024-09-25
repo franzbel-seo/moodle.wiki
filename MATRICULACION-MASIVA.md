@@ -50,8 +50,8 @@ Muéstrame el resultado en forma de tabla
 
 ### PASO 5: VERIFICAR LOS PARTICIPANTES DEL CURSO
 ![5  verificar_participantes](https://github.com/user-attachments/assets/5820fdb3-2e3b-40a1-982f-35731ab4bee1)
-
-### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
 ![6  participantes](https://github.com/user-attachments/assets/518f9ac6-1611-4389-a621-63e02a72c94a)
+### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
+
 
 
