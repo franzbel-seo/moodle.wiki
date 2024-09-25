@@ -1,0 +1,63 @@
+## MATRICULACIÓN MANUAL DE ESTUDIANTES
+### PREPARAR EL ARCHIVO CSV
+Cosas importantes a considerar:
+1. Para realizar la matriculación todos los parámetros son obligatorios.
+El nombre de usuario ***(username)*** solo puede contener letras minúsculas del alfabeto, números, guión '-', guión bajo '_', punto '.' o arroba '@'
+
+2. El valor de la contraseña debe cumplir con los siguientes requisitos:
+* Longitud de la contraseña: 8
+* Dígitos: 1
+* Letras minúsculas: 1
+* Letras mayúsculas: 1
+* Caracteres no alfanuméricos: 1
+3. El correo electrónico ***(email)*** tiene el formato: nombre@ejemplo.com
+4. El valor del parámetro ***course1*** debe ser el nombre corto del curso
+
+#### PROMPT
+```
+Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es mostrar el contenido de un archivo CSV para poder matricular masivamente usuarios en un determinado curso de Moodle. Sigue estrictamente las siguientes instrucciones:
+
+1. Los estudiantes se deben matricular en el curso: Gastronomía en Bolivia
+2. Debes crear y matricular a:20 usuarios.
+3. Los campos que debe incorporar el archivo son los siguientes:
+
+username. El nombre del usuario se formará con el primer nombre y el primer apellido del usuario separados por un punto
+firstname. Crea el apellido del usuario
+password. El valor de ""password"" siempre sera Ucb.1234
+email. Crear una dirección de correo electrónico donde el nombre de usuario sera el mismo que creas para username y el domino  siempre sera postgrado.ucb.edu.bo 
+course1. El valor de ""course1"" siempre será: GAS
+role1. El valor de ""role1"" siempre será: student
+
+A continuación te presento un ejemplo de un archivo CSV con los campos requeridos para ayudarte a estructurar el archivo correctamente: 
+username,firstname,lastname,password,email,course1,role1
+franz.beltran,Franz,Beltran,Ucb.1234,franz.beltran@postgrado.ucb.edu.bo,SEG,student
+```
+#### PROMPT OPCIONAL
+```
+Muéstrame el resultado en forma de tabla
+```
+### PASO 1: OPCIÓN SUBIR USUARIOS
+![1  opcion-subir-usuarios](https://github.com/user-attachments/assets/4e5ea5c9-16be-41e5-94d6-2aa63789c2de)
+
+### PASO 2: SUBIR USUARIOS
+![2  subir-usuarios](https://github.com/user-attachments/assets/788184c4-b75f-4a16-bd62-afb6c4a3fdd5)
+
+### PASO 3: CONFIGURACIÓN Y VALORES POR DEFECTO
+![3  configuracion_y_valores_por_defecto](https://github.com/user-attachments/assets/97738b4a-5738-42d5-a805-e30780f7bc7a)
+
+### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
+![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
+
+### PASO 5: VERIFICAR LOS PARTICIPANTES DEL CURSO
+#### PASO 5.1 Ir al curso
+![5  verificar_participantes](https://github.com/user-attachments/assets/5820fdb3-2e3b-40a1-982f-35731ab4bee1)
+#### PASO 5.2 Ver los participantes del curso
+![6  participantes](https://github.com/user-attachments/assets/518f9ac6-1611-4389-a621-63e02a72c94a)
+### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
+#### PASO 6.1 Iniciar sesión como estudiante
+![7 login](https://github.com/user-attachments/assets/24e24371-0369-44cc-a1b3-9f1ffc4fc3c1)
+
+#### PASO 6.2 Ir a mis cursos
+![8 mis_cursos](https://github.com/user-attachments/assets/8e9e2262-8397-4800-87a8-ff046649216a)
+
+
