@@ -49,7 +49,9 @@ Muéstrame el resultado en forma de tabla
 ![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
 
 ### PASO 5: VERIFICAR LOS PARTICIPANTES DEL CURSO
+#### PASO 5.1 Ir al curso
 ![5  verificar_participantes](https://github.com/user-attachments/assets/5820fdb3-2e3b-40a1-982f-35731ab4bee1)
+#### PASO 5.2 Ver los participantes del curso
 ![6  participantes](https://github.com/user-attachments/assets/518f9ac6-1611-4389-a621-63e02a72c94a)
 ### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
 
