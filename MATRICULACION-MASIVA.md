@@ -43,6 +43,13 @@ Muéstrame el resultado en forma de tabla
 ![2  subir-usuarios](https://github.com/user-attachments/assets/788184c4-b75f-4a16-bd62-afb6c4a3fdd5)
 
 ### PASO 3: CONFIGURACIÓN Y VALORES POR DEFECTO
+#### Tipo de subida
+El tipo de subida especifica cómo manejar las cuentas existentes. Los valores posibles son:
+* **Agregar sólo nuevos, pasar por alto usuarios existentes**: Es el tipo de carga predeterminado de Moodle. Crea una nueva cuenta de usuario para cada registro del archivo cargado. Si se encuentra un nombre de usuario en el archivo cargado que coincide con un nombre de usuario existente, se omite ese registro del archivo. Al omitir la cuenta, no se modifican los datos del registro existente (a diferencia de la opción "Agregar nuevos y actualizar usuarios existentes") y no se crea una segunda cuenta de usuario nueva (a diferencia de la opción "Agregar todo, añadir contador a nombres de usuarios si fuera necesario.").
+* **Agregar todo, añadir contador a nombres de usuarios si fuera necesario.**: Crea una nueva cuenta de usuario para cada registro del archivo cargado. Si se encuentra una cuenta de usuario existente, se creará una nueva cuenta con un número agregado al nombre de usuario. Por ejemplo, si ya existe una cuenta de usuario para el nombre de usuario 'jsmith' y un nuevo registro en el archivo cargado contiene un registro para el nombre de usuario 'jsmith', se crea una cuenta de usuario adicional con un 1 agregado al nombre de usuario para producir el usuario 'jsmith1'.
+* **Agregar nuevos y actualizar usuarios existentes**: Crea una nueva cuenta de usuario para cada usuario nuevo en el archivo cargado. Si se encuentra una cuenta de usuario existente con el mismo nombre de usuario, la información de la cuenta se actualiza con los datos del archivo cargado.
+* **Actualizar sólo usuarios existentes**: Ignora los usuarios nuevos que se encuentran en el archivo cargado y actualiza la cuenta de usuario si se encuentra un registro de nombre de usuario coincidente en el archivo cargado.
+
 #### Contraseña de nuevo usuario
 Los valores posibles son:
 * **Crear contraseña si es necesario y enviarla por correo electrónico**: crea una contraseña predeterminada aleatoria para cada nueva cuenta de usuario si no se proporciona una en el archivo cargado y envía por correo electrónico al usuario su información de usuario y la nueva contraseña.
