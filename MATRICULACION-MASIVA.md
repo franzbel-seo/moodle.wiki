@@ -58,7 +58,7 @@ La estandarización de nombres de usuario se utiliza de forma predeterminada par
 
 * **No**: Omite la estandarización de los nombres de usuario que se encuentran en el archivo cargado, de modo que los nombres de usuario recién creados o actualizados serán exactamente como están en el archivo cargado (no recomendado).
 
-![3  configuracion_y_valores_por_defecto](https://github.com/user-attachments/assets/97738b4a-5738-42d5-a805-e30780f7bc7a)
+![1  Configuracio y valores](https://github.com/user-attachments/assets/0ca7c3df-c9fd-482d-a8e8-a66bc3bf0944)
 
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
 ![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
