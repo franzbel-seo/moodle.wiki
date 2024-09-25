@@ -55,7 +55,9 @@ Muéstrame el resultado en forma de tabla
 ![6  participantes](https://github.com/user-attachments/assets/518f9ac6-1611-4389-a621-63e02a72c94a)
 ### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
 #### PASO 6.1 Iniciar sesión como estudiante
+![7 login](https://github.com/user-attachments/assets/24e24371-0369-44cc-a1b3-9f1ffc4fc3c1)
 
 #### PASO 6.2 Ir a mis cursos
+![8 mis_cursos](https://github.com/user-attachments/assets/8e9e2262-8397-4800-87a8-ff046649216a)
 
 
