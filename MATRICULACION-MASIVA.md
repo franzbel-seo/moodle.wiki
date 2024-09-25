@@ -52,6 +52,11 @@ La opción Forzar cambio de contraseña especifica cuándo etiquetar una cuenta 
 * **Usuarios con contraseña débil**: Si la cuenta de usuario tiene una contraseña débil según lo definido en la política de contraseñas del sitio, el usuario se verá obligado a cambiar la contraseña durante el próximo intento de inicio de sesión.
 * **Ninguno**: Ninguno de los usuarios incluidos en el archivo cargado se verá obligado a cambiar la contraseña durante el próximo intento de inicio de sesión del usuario.
 * **Todos**: Todos los usuarios en el archivo cargado estarán obligados a cambiar la contraseña durante el próximo intento de inicio de sesión del usuario.
+#### Estandarizar nombres de usuario
+La estandarización de nombres de usuario se utiliza de forma predeterminada para convertir el nombre de usuario a minúsculas y eliminar los caracteres no válidos. Es posible no estandarizar los nombres de usuario, pero no se recomienda hacerlo. Los valores posibles son:
+* **Si**: Estandariza los nombres de usuario que se encuentran en el archivo cargado antes de actualizar cuentas de usuario existentes o crear nuevas para que el nombre de usuario solo contenga letras minúsculas y números.
+
+* **No**: Omite la estandarización de los nombres de usuario que se encuentran en el archivo cargado, de modo que los nombres de usuario recién creados o actualizados serán exactamente como están en el archivo cargado (no recomendado).
 
 ![3  configuracion_y_valores_por_defecto](https://github.com/user-attachments/assets/97738b4a-5738-42d5-a805-e30780f7bc7a)
 
