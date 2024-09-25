@@ -48,5 +48,8 @@ Muéstrame el resultado en forma de tabla
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
 ![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
 
+### PASO 5: VERIFICAR LOS PARTICIPANTES DEL CURSO
+
+### PASO 6: VERIFICAR EL INGRESO DE UNO DE LOS MATRICULADOS
 
 
