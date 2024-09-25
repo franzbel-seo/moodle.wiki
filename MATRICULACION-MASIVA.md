@@ -5,11 +5,11 @@ Cosas importantes a considerar:
 El nombre de usuario (username) solo puede contener letras minúsculas del alfabeto, números, guión '-', guión bajo '_', punto '.' o arroba '@'
 
 2. El valor de la contraseña debe cumplir con los siguientes requisitos:
-Longitud de la contraseña: 8
-Dígitos: 1
-Letras minúsculas: 1
-Letras mayúsculas: 1
-Caracteres no alfanuméricos: 1
+* Longitud de la contraseña: 8
+* Dígitos: 1
+* Letras minúsculas: 1
+* Letras mayúsculas: 1
+* Caracteres no alfanuméricos: 1
 3. El correo electrónico (email) tiene el formato: nombre@ejemplo.com
 4. El valor del parámetro **course1** debe ser el nombre corto del curso
 
