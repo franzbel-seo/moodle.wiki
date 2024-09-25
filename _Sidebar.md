@@ -2,4 +2,5 @@
 * [Creación manual de un Curso](CURSOS)
 * [Creación masiva de cursos](CREACIÓN-MASIVA-DE-CURSOS)
 * [Creación manual de un usuario](USUARIO)
+* [Matriculación manual de un usuario](MATRICULACION-MANUAL)
 * [Matriculación masiva de usuarios](MATRICULACION-MASIVA)
