@@ -1,5 +1,18 @@
 ## MATRICULACIÓN MASIVA DE ESTUDIANTES
 ### PREPARAR EL ARCHIVO CSV
+Cosas importantes a considerar:
+1. Para realizar la matriculación todos los parámetros son obligatorios.
+El nombre de usuario (username) solo puede contener letras minúsculas del alfabeto, números, guión '-', guión bajo '_', punto '.' o arroba '@'
+
+2. El valor de la contraseña debe cumplir con los siguientes requisitos:
+Longitud de la contraseña: 8
+Dígitos: 1
+Letras minúsculas: 1
+Letras mayúsculas: 1
+Caracteres no alfanuméricos: 1
+3. El correo electrónico (email) tiene el formato: nombre@ejemplo.com
+4. El valor del parámetro **course1** debe ser el nombre corto del curso
+
 #### PROMPT
 ```
 Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es mostrar el contenido de un archivo CSV para poder matricular masivamente usuarios en un determinado curso de Moodle. Sigue estrictamente las siguientes instrucciones:
