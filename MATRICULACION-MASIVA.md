@@ -43,6 +43,13 @@ Muéstrame el resultado en forma de tabla
 ![2  subir-usuarios](https://github.com/user-attachments/assets/788184c4-b75f-4a16-bd62-afb6c4a3fdd5)
 
 ### PASO 3: CONFIGURACIÓN Y VALORES POR DEFECTO
+#### Contraseña de nuevo usuario
+Los valores posibles son:
+* **Crear contraseña si es necesario y enviarla por correo electrónico**: crea una contraseña predeterminada aleatoria para cada nueva cuenta de usuario si no se proporciona una en el archivo cargado y envía por correo electrónico al usuario su información de usuario y la nueva contraseña.
+* **Campo requerido en el archivo**: requiere que se proporcione una contraseña en el archivo cargado. Si no se proporciona una contraseña, se genera un error y no se crea la cuenta de usuario. No se envía ninguna notificación de esta información de usuario o contraseña al usuario.
+#### Forzar cambio de contareña
+Los valores posibles son:
+
 ![3  configuracion_y_valores_por_defecto](https://github.com/user-attachments/assets/97738b4a-5738-42d5-a805-e30780f7bc7a)
 
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
