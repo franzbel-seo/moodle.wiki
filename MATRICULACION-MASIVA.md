@@ -37,12 +37,16 @@ franz.beltran,Franz,Beltran,Ucb.1234,franz.beltran@postgrado.ucb.edu.bo,SEG,stud
 Muéstrame el resultado en forma de tabla
 ```
 ### PASO 1: OPCIÓN SUBIR USUARIOS
+![1  opcion-subir-usuarios](https://github.com/user-attachments/assets/4e5ea5c9-16be-41e5-94d6-2aa63789c2de)
 
 ### PASO 2: SUBIR USUARIOS
+![2  subir-usuarios](https://github.com/user-attachments/assets/788184c4-b75f-4a16-bd62-afb6c4a3fdd5)
 
 ### PASO 3: CONFIGURACIÓN Y VALORES POR DEFECTO
+![3  configuracion_y_valores_por_defecto](https://github.com/user-attachments/assets/97738b4a-5738-42d5-a805-e30780f7bc7a)
 
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
+![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
 
 
 
