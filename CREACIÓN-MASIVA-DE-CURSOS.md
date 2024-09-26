@@ -14,11 +14,25 @@ Para cada categoria hacemos clic en ella y copiamos el ***categoryid*** de la ba
 |DIPLOMADO EN COMPETENCIAS TIC Y TAC|7|
 |DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR|8|
 
-### PASO 3: SUBIR CURSOS
-
-
-
+### PASO 3: GENERAR EL ARCIVO CSV
 #### PROMPT
 ```
+Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es mostrar el contenido de un archivo CSV  para poder importar cursos masivamente en Moodle. Sigue estrictamente las siguientes instrucciones:
 
+1. Los cursos deben estar creados para la categoría GASTRONOMÍA
+2. Debes crear 20 cursos.
+3. Los campos que debe incorporar el archivo son los siguientes:
+
+fullname. Crea un nombre apropiado para el curso en base a la categoría 
+shortname. El valor de ""shortname"" debe ser 3 letras en mayúscula en base al nombre de curso creado
+category. El valor de ""category"" siempre será: 3
+startdate. El formato de stardate sera ""yyyy-mm-dd"" y su valor siempre será: 2024-07-20
+format. El valor de ""format"" siempre será: weeks
+numsections. El valor de ""numsections"" siempre será: 8
+category. El valor de ""showgrades"" siempre será: 1
+
+A Continuación te presento un ejemplo de un archivo CSV con los campos requeridos para ayudarte a estructurar el archivo correctamente: 
+
+fullname,shortname,category,startdate,format,numsections,showgrades
+NOMBRE DE LA ASIGNATURA,NDA,3,2024-07-20,weeks,8,1
 ```
