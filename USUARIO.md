@@ -1,5 +1,5 @@
 ## CREACIÓN MANUAL DE USUARIO
-
+Como administradores podemos crear una cuenta manualmente.
 ### PLANIFICACIÓN INICIAL
 <table>
     <tbody>
@@ -123,22 +123,22 @@
         <tr>    
             <td>Nombre - fonético</td>
             <td></td>
-            <td></td>
+            <td>Pronunciación del nombre</td>
         </tr>
         <tr>    
             <td>Apellido(s) - fonético</td>
             <td></td>
-            <td></td>
+            <td>Pronunciación de los apellidos</td>
         </tr>
         <tr>    
             <td>Nombre intermedio</td>
             <td></td>
-            <td></td>
+            <td>segundo nombre de los angloparlantes</td>
         </tr>
         <tr>    
             <td>Nombre alternativo</td>
             <td></td>
-            <td></td>
+            <td>Apodo</td>
         </tr>
         <tr>
             <th colspan="3">INTERESES</th>
