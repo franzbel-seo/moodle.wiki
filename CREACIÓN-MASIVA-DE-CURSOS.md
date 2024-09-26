@@ -41,14 +41,20 @@ fullname,shortname,category,startdate,format,numsections,showgrades
 NOMBRE DE LA ASIGNATURA,NDA,3,2024-07-20,weeks,8,1
 ```
 ### PASO 4: OPCIÓN SUBIR CURSOS
+![3  opcion subir cursos](https://github.com/user-attachments/assets/12601088-d6c2-4fac-84ad-19b4e36e25a0)
 
 ### PASO 5: SUBIR CURSOS
+![4 subir cursos](https://github.com/user-attachments/assets/2c9ea964-57b7-45f3-822a-db13784199bb)
 
 ### PASO 6: OPCIONES DE IMPORTACIÓN
 Opciones para crear o actualizar cursos
+![5  opciones de importacion](https://github.com/user-attachments/assets/047b9f81-4b2e-4551-85dd-2265ace8b164)
 
 ### PASO 7: PROCESO DEL CURSO
+![6  Proceso del curso](https://github.com/user-attachments/assets/2d72facd-2b8d-49cf-b764-63d5ec0d8c47)
 
 ### PASO 8: VALORES POR DEFECTO DEL CURSO
+![7  Valores por defecto](https://github.com/user-attachments/assets/3b806e4b-e985-46aa-ae9a-cc82fccb3d04)
 
 ### PASO 9: RESULTADOS DE LA CARGA DE CURSOS
+![8 resultados](https://github.com/user-attachments/assets/96a73849-f39c-4cc0-a6cc-b195cd91619c)
