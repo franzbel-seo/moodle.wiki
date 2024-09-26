@@ -65,6 +65,17 @@ La estandarización de nombres de usuario se utiliza de forma predeterminada par
 
 * **No**: Omite la estandarización de los nombres de usuario que se encuentran en el archivo cargado, de modo que los nombres de usuario recién creados o actualizados serán exactamente como están en el archivo cargado (no recomendado).
 
+#### Seleccionar para operaciones masivas con usuarios
+Una vez que el archivo cargado haya terminado de procesarse (se hayan creado todas las cuentas nuevas y se hayan actualizado las cuentas existentes según lo especificado en la configuración anterior), existe una opción para seleccionar algunas de esas cuentas de usuario para realizar acciones de usuario en masa adicionales, como:
+1. Confirmar cuentas de usuario creadas a través del autorregistro basado en correo electrónico que aún no hayan sido confirmadas por el usuario
+2. Enviar un mensaje (requiere que la mensajería esté habilitada)
+3. Eliminar cuentas de usuario
+4. Mostrar una lista de usuarios en una página
+5. Descargar datos de usuario en formato de archivo de texto, ODS o Excel
+6. Forzar a los usuarios a cambiar sus contraseñas
+7. Agregar usuarios a una cohorte
+Por defecto, no se selecciona ningún usuario para acciones de usuario en masa.
+
 ![1  Configuracio y valores](https://github.com/user-attachments/assets/0ca7c3df-c9fd-482d-a8e8-a66bc3bf0944)
 
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
