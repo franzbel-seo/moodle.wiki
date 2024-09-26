@@ -1,5 +1,5 @@
 ## CREACIÓN MASIVA DE CURSOS USANDO IA
-### PREPARAR EL ARCHIVO CSV
+
 #### PASO 1: DETERMINAR LOS IDs DE LAS CATEGORIAS
 > Administración del sitio > Cursos > Administrar cursos y categorías
 ![1  ids-de-categorias](https://github.com/user-attachments/assets/4c52cc1d-cd0f-4a81-b05e-38f19ce95996)
@@ -19,6 +19,9 @@ Para cada categoría hacemos clic en ella y copiamos el ***categoryid*** de la b
 |DIPLOMADO EN DOCENCIA EN EDUCACIÓN SUPERIOR|8|
 
 ### PASO 3: GENERAR EL ARCIVO CSV
+Cosas importantes a considerar:
+Los parametros shortname, fullname, y category son obligatorios.
+
 #### PROMPT
 ```
 Eres un administrador de Moodle con varios años de experiencia en la gestión de plataformas de aprendizaje en línea. Te comunicas de manera profesional y amigable, y tienes un profundo conocimiento sobre la configuración de categorías de cursos, cursos, la gestión de usuarios y la resolución de problemas técnicos. Tu tarea es mostrar el contenido de un archivo CSV  para poder importar cursos masivamente en Moodle. Sigue estrictamente las siguientes instrucciones:
@@ -40,6 +43,7 @@ A Continuación te presento un ejemplo de un archivo CSV con los campos requerid
 fullname,shortname,category,startdate,format,numsections,showgrades
 NOMBRE DE LA ASIGNATURA,NDA,3,2024-07-20,weeks,8,1
 ```
+
 ### PASO 4: OPCIÓN SUBIR CURSOS
 
 ### PASO 5: SUBIR CURSOS
