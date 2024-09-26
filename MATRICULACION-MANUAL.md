@@ -1,6 +1,6 @@
 ## MATRICULACIÓN MANUAL DE ESTUDIANTES
-### PASO 1: Dentro del curso ir a **Participantes**
+### PASO 1: DENTRO DEL CURSO IR A **Participantes**
 
-### PASO 2: Hacer clic en el botón Matricular Usuarios
+### PASO 2: HACER CLIC EN EL BOTÓN MATRICULAR USUARIOS
 
-### PASO 3: Seleccionar usuario y asignar rol
+### PASO 3: SELECCIONAR USUARIO Y ASIGNAR ROL
