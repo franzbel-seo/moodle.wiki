@@ -40,3 +40,15 @@ A Continuación te presento un ejemplo de un archivo CSV con los campos requerid
 fullname,shortname,category,startdate,format,numsections,showgrades
 NOMBRE DE LA ASIGNATURA,NDA,3,2024-07-20,weeks,8,1
 ```
+### PASO 4: OPCIÓN SUBIR CURSOS
+
+### PASO 5: SUBIR CURSOS
+
+### PASO 6: OPCIONES DE IMPORTACIÓN
+Opciones para crear o actualizar cursos
+
+### PASO 7: PROCESO DEL CURSO
+
+### PASO 8: VALORES POR DEFECTO DEL CURSO
+
+### PASO 9: RESULTADOS DE LA CARGA DE CURSOS
