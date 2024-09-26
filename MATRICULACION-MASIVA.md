@@ -78,6 +78,13 @@ Por defecto, no se selecciona ningún usuario para acciones de usuario en masa.
 
 ![1  Configuracio y valores](https://github.com/user-attachments/assets/0ca7c3df-c9fd-482d-a8e8-a66bc3bf0944)
 
+Puede proporcionar valores de usuario predeterminados para algunos campos que no están incluidos en el archivo cargado. Algunos campos incluyen:
+* **Visibilidad del correo electrónico**
+* **Subscripción automática al foro**:
+* **Ciudad**:
+* **Número de ID**:
+* **Institución**:
+* **Departamento**:
 ### PASO 4: RESULTADOS DE SUBIDA DE USUARIOS
 ![4  resultados-de-subida](https://github.com/user-attachments/assets/2054408c-f7d1-4f73-a42b-b452ad28e161)
 
